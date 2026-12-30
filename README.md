@@ -1,12 +1,8 @@
 # Panthera
 
-Static copy of the Panthera studio site.
+Website of Panthera, a web design studio in Penang.
 
-Live site: https://panthera.grok.me
+Everything is in `index.html`, with its photos and fonts beside it. No build step.
+The previous site is kept at the tag `old-site-26-dec`.
 
-Pages: Home, Services, Work, Contact, Privacy, Cookies, Terms, Accessibility.
-
-The enquiry form opens WhatsApp with the message filled in. Nothing is stored on a server.
-This copy is marked `noindex` so it does not compete with the live site.
-
-To publish with GitHub Pages: Settings → Pages → Deploy from branch `main` → `/ (root)`.
+Photos: nasi lemak and salon from Wikimedia Commons, espresso from the scikit-image sample set, Beach Street around 1910 by C.J. Kleingrothe (KITLV). Fonts: Archivo, Lilita One, DM Serif Display and Yeseva One (SIL Open Font License).
