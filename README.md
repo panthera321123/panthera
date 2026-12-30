@@ -6,4 +6,4 @@ Earlier versions: branches `old-site-26-dec` and `shophouse-version`.
 
 Contact number, prices and answers all live in `index.html`.
 
-All images are 3D renders made for Panthera. Fonts: Instrument Sans, Italiana, Cormorant Garamond (SIL Open Font License).
+Fonts: Instrument Sans, Italiana, Cormorant Garamond (SIL Open Font License).
