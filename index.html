@@ -1,190 +1,134 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8">
-<title>Panthera | Websites for Penang businesses</title>
-<meta name="description" content="Panthera builds websites for businesses in Penang. See your first screen free, before you pay.">
-<link rel="canonical" href="https://panthera321123.github.io/panthera/"><link rel="icon" href="favicon.svg"><meta name="theme-color" content="#2b4fc7">
-<meta property="og:type" content="website"><meta property="og:title" content="Panthera: open your shop online"><meta property="og:description" content="Type your business name, roll up the shutter, and see how your website could look."><meta property="og:url" content="https://panthera321123.github.io/panthera/"><meta property="og:image" content="https://panthera321123.github.io/panthera/preview.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="archivo.woff2" as="font" type="font/woff2" crossorigin><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><meta charset="utf-8"><title>Panthera</title>
+<meta name="description" content="Panthera designs websites that are hard to ignore. See the first screen of yours before you pay.">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#000000">
+<link rel="canonical" href="https://panthera321123.github.io/panthera/"><link rel="icon" href="favicon.svg">
+<meta property="og:type" content="website"><meta property="og:title" content="Panthera. Hard to ignore."><meta property="og:description" content="See the first screen of your website before you pay."><meta property="og:url" content="https://panthera321123.github.io/panthera/"><meta property="og:image" content="https://panthera321123.github.io/panthera/preview-2.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="sans.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-@font-face{font-family:Archivo;src:url(archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
-@font-face{font-family:Lilita;src:url(lilita.woff2) format("woff2");font-display:swap}
-@font-face{font-family:DMSerif;src:url(dmserif.woff2) format("woff2");font-display:swap}
-@font-face{font-family:Yeseva;src:url(yeseva.woff2) format("woff2");font-display:swap}
-:root{--wall:#2b4fc7;--deep:#142a78;--ink:#0f1a44;--sky:#dbe4ff;--sun:#ffd21f;--white:#fff}
-*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{margin:0;color-scheme:light;background:#fff;color:var(--ink);font:400 17px/1.55 Archivo,Arial,sans-serif;overflow-x:clip}
-h1,h2,h3,p,ul,ol{margin:0;padding:0}h1,h2{font-weight:800;font-stretch:118%;line-height:1.04;letter-spacing:-.025em;text-wrap:balance}h2{font-size:clamp(32px,5vw,54px)}h3{font-size:22px;line-height:1.2;font-weight:750}
-a{color:inherit}button,input,select{font:inherit;color:inherit}img{display:block;max-width:100%}.wrap{max-width:1240px;margin:auto;padding-inline:clamp(18px,4vw,48px)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:10px 24px;border:0;border-radius:6px;background:var(--sun);color:var(--ink);font-weight:750;text-decoration:none;cursor:pointer;text-align:center}.btn:hover{background:#ffe066}
-:focus-visible{outline:3px solid var(--sun);outline-offset:3px;box-shadow:0 0 0 3px var(--ink)}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@font-face{font-family:Sans;src:url(sans.woff2) format("woff2");font-weight:400 700;font-stretch:75% 100%;font-display:swap}
+@font-face{font-family:Italiana;src:url(italiana.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Cormorant;src:url(cormorant.woff2) format("woff2");font-display:swap}
+*{box-sizing:border-box;min-width:0;margin:0}html{background:#000;scroll-behavior:smooth}
+body{background:#000;color:#fff;font:400 16px/1.5 Sans,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}ul{list-style:none;padding:0}
+:root{--x:clamp(22px,4.4vw,72px);--dim:#a3a7ad}
+h1,h2{font-weight:500;letter-spacing:-.035em;line-height:1;text-wrap:balance}h1{font-size:clamp(50px,7.3vw,124px)}h2{font-size:clamp(42px,6.2vw,96px)}
+.b{display:inline-flex;align-items:center;justify-content:center;min-height:48px;min-width:176px;padding:8px 26px;border-radius:4px;font-weight:500;font-size:15px;background:#fff;color:#000;transition:background .25s,color .25s}.b:hover{background:#d5d7da}
+.g{background:#ffffff1f;color:#fff;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}.g:hover{background:#ffffff3d}
+.bs{display:flex;flex-wrap:wrap;gap:12px}:focus-visible{outline:2px solid #fff;outline-offset:4px}
+header{position:fixed;inset:0 0 auto;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:18px var(--x);transition:transform .4s,background .4s}header.up{transform:translateY(-110%)}header.on{background:linear-gradient(#000c,#0000)}
+.logo{font-weight:600;font-size:16px;letter-spacing:.34em;padding:10px 0}header nav{display:flex;gap:clamp(18px,2.4vw,36px);font-size:15px;font-weight:500}header nav a{padding:10px 0}header nav a:hover{opacity:.65}
+.hero{position:relative;height:100svh;min-height:600px;overflow:hidden}.hero canvas,.hero .still{position:absolute;inset:0;width:100%;height:100%}.still{object-fit:cover;object-position:70% 30%}
+.hero .t{position:absolute;left:var(--x);right:var(--x);bottom:clamp(38px,7vh,84px);z-index:2;opacity:0;animation:in 1.6s 1.5s forwards}.hero p{font-size:clamp(17px,1.4vw,21px);margin:18px 0 28px;color:#d6d8db;max-width:34ch}@keyframes in{to{opacity:1}}
+.say{padding:clamp(130px,24vh,280px) var(--x);max-width:1500px;margin:auto}.say p{font-size:clamp(33px,5vw,78px);line-height:1.1;letter-spacing:-.03em;font-weight:500;text-wrap:balance}.say span{color:#ffffff2e;transition:color .5s}.say span.l{color:#fff}
+.set{position:relative}.c{position:sticky;top:0;height:100svh;min-height:640px;overflow:hidden;background:#000}.c>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cap{position:absolute;right:var(--x);bottom:22px;z-index:3;font-size:13px;color:#fffc}
+.ui{position:absolute;inset:0;z-index:2;padding:96px var(--x) 64px;display:flex;flex-direction:column;justify-content:flex-end}
+.ember{background:linear-gradient(90deg,#0000 35%,#0009 75%)}.ember .in{margin-left:auto;width:min(520px,100%)}.ember h2{font:400 clamp(58px,7.4vw,118px)/.9 Cormorant,Georgia,serif;letter-spacing:-.03em}.ember .in>p{font:400 21px/1.35 Cormorant,serif;margin:18px 0 26px;color:#f3dcc4}
+.opt{display:flex;flex-wrap:wrap;gap:4px 22px;margin-bottom:14px}.opt button{min-height:44px;font-size:16px;color:#ffffff94;border-bottom:1px solid #0000;transition:color .2s}.opt button:hover{color:#fff}.opt [aria-pressed=true]{color:#fff;border-color:currentColor}.ember .b{background:#ffb067;color:#1b0b00;margin-top:8px}.ok{min-height:26px;margin-top:14px;font-size:15px;color:#fffd}
+.scent .ui{justify-content:center}.scent h2{font:400 clamp(64px,11.5vw,196px)/.86 Italiana,Georgia,serif;letter-spacing:-.02em}.scent .in{max-width:560px}.scent .in>p{margin:22px 0 24px;color:#e9d2c0;max-width:36ch}.scent .b{background:#e9a273;color:#1c0c03}
+.water{color:#fff}.water .ui{justify-content:space-between;background:linear-gradient(#00000040,#0000 30%,#0000 45%,#0009)}.water h2{font-weight:400;font-stretch:75%;font-size:clamp(54px,8.6vw,146px);letter-spacing:-.05em;text-align:center}.menu{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 clamp(18px,3vw,56px)}.menu button{text-align:left;padding:14px 0 18px;border-top:1px solid #ffffff66;opacity:.72;transition:opacity .3s}.menu button:hover,.menu [aria-pressed=true]{opacity:1;border-color:#fff}.menu b{display:block;font-weight:500;font-size:19px}.menu span{font-size:14px}
+.tap{position:relative;min-height:100svh;display:grid;align-items:end;overflow:hidden}.tap>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:translateX(17%)}.tap::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#000 17%,#0000 48%),linear-gradient(#0000 70%,#000b)}.tap .in{position:relative;z-index:2;padding:110px var(--x) 70px;max-width:640px}.tap .in>p{margin:18px 0 24px;color:#d6d8db;font-size:18px;max-width:38ch}.tap .sum{display:flex;align-items:center;flex-wrap:wrap;gap:16px 26px;margin-top:14px}.sum strong{font-size:34px;font-weight:500;letter-spacing:-.03em}.fine{font-size:13px;color:var(--dim);margin-top:16px}
+.buy{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);background:#000}.eye{position:sticky;top:0;height:100svh;overflow:hidden}.eye img{width:100%;height:100%;object-fit:cover;object-position:60% 50%}.eye::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0000 60%,#000),linear-gradient(#000 0,#0000 18% 82%,#000)}
+.pick{padding:130px var(--x) 90px clamp(20px,2.5vw,40px);min-height:100svh}.pick h2{font-size:clamp(40px,4.6vw,70px)}.mod{margin:44px 0 0}.mod button{display:flex;justify-content:space-between;align-items:baseline;width:100%;padding:19px 0;border-top:1px solid #ffffff2b;text-align:left;font-size:clamp(22px,2vw,28px);letter-spacing:-.02em;font-weight:500;color:#ffffff75;transition:color .25s}.mod button:last-child{border-bottom:1px solid #ffffff2b}.mod button:hover,.mod [aria-pressed=true]{color:#fff}.mod span{font-variant-numeric:tabular-nums}
+.what{min-height:236px;padding:28px 0}.what p{font-size:18px;color:#d6d8db;max-width:42ch}.what li{padding:6px 0;color:var(--dim)}.what ul{margin-top:14px}
+.more{margin-top:54px;font-size:15px;color:var(--dim)}.more div{display:flex;justify-content:space-between;gap:20px;padding:9px 0}.more b{font-weight:500;color:#fff}
+.how{padding:clamp(110px,18vh,200px) var(--x);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px clamp(28px,5vw,90px)}.how h3{font-size:clamp(30px,3.2vw,50px);font-weight:500;letter-spacing:-.03em;line-height:1.05}.how p{margin-top:14px;color:var(--dim);font-size:17px;max-width:32ch}
+.end{position:relative;height:100svh;min-height:560px;overflow:hidden;display:grid;place-content:end center;text-align:center;padding:0 var(--x) 12vh}.end>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}.end::after{content:"";position:absolute;inset:0;background:linear-gradient(#000 0,#0000 25%,#0003 50%,#000 96%)}.end div{position:relative;z-index:2}.end .bs{justify-content:center;margin-top:28px}
+footer{padding:34px var(--x) 40px;display:flex;flex-wrap:wrap;gap:10px 34px;font-size:13px;color:#8f9399}footer a:hover{color:#fff}footer .cr{margin-left:auto}
+@media(max-width:860px){header nav a:first-child{display:none}.logo{font-size:14px}.hero .t .b,.end .b{flex:1}.cap{left:var(--x);right:auto;bottom:16px}.ui{padding-bottom:52px}
+.ember{background:linear-gradient(#0000 20%,#000d 62%)}.c.em>img{object-position:9% 50%;height:66%}.opt{gap:0 20px;margin-bottom:6px}.ember .in>p{margin:12px 0 14px}
+.scent .ui{justify-content:flex-end;background:linear-gradient(#0000 38%,#000e 72%)}.c.scent>img{object-position:79% 50%;height:74%}.scent .in>p{margin:14px 0 12px}
+.menu{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.menu button{padding:10px 0 14px}.menu b{font-size:17px}.c.water>img{object-position:52% 50%}
+.tap>img{height:auto;aspect-ratio:16/10;width:128%;max-width:none;top:76px;left:-12%;transform:none}.tap::after{background:linear-gradient(#0000 0 285px,#000 350px)}.tap .in{padding:372px var(--x) 60px}
+.buy{grid-template-columns:minmax(0,1fr)}.eye{position:relative;height:52svh}.eye::after{background:linear-gradient(#000 0,#0000 25% 70%,#000)}.pick{padding:20px var(--x) 80px}.how{grid-template-columns:minmax(0,1fr)}footer .cr{margin-left:0}}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-delay:0s!important;transition:none!important}html{scroll-behavior:auto}.c{position:relative}}
 </style></head><body>
-
-<style>
-.nav{position:sticky;top:0;z-index:20;background:var(--wall);color:#fff}.nav .wrap{display:flex;align-items:center;gap:26px;min-height:68px}
-.logo{font-weight:850;font-stretch:125%;font-size:21px;letter-spacing:-.02em;text-decoration:none;margin-right:auto}
-.nav nav{display:flex;gap:24px}.nav nav a{text-decoration:none;font-weight:600;padding:10px 0}.nav nav a:hover{text-decoration:underline;text-underline-offset:5px}
-.lang{display:flex;border:2px solid #ffffff80;border-radius:6px;overflow:hidden}.lang button{background:none;border:0;color:#fff;width:46px;height:42px;font-weight:700;cursor:pointer}.lang [aria-pressed=true]{background:#fff;color:var(--deep)}
-@media(max-width:820px){.nav nav{display:none}.nav .wrap{min-height:62px}}
-.hero{background:var(--wall) radial-gradient(120% 80% at 80% 0,#3d63dc,#2b4fc700 70%);color:#fff}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,72px);align-items:end}
-.pitch{align-self:center;padding-block:48px}.hero h1{font-size:clamp(42px,6.2vw,78px)}.pitch>p{font-size:19px;margin:20px 0 28px;max-width:36ch}
-.pitch label,.pitch legend{font-weight:700;display:block;margin-bottom:8px;padding:0}#shop{width:100%;height:60px;border:0;border-radius:6px;padding:0 18px;font-size:20px;font-weight:650;background:#fff;color:var(--ink)}
-fieldset{border:0;margin:20px 0 26px;padding:0}.kinds{display:flex;flex-wrap:wrap;gap:8px}.kinds button,.pick button{min-height:46px;padding:8px 18px;border:2px solid #ffffff8c;background:none;color:#fff;border-radius:6px;font-weight:650;cursor:pointer}.kinds [aria-pressed=true]{background:#fff;color:var(--deep);border-color:#fff}
-.front{padding-top:34px;filter:drop-shadow(0 24px 26px #0c1c5b80)}
-.sign{position:relative;z-index:3;min-height:104px;display:grid;place-items:center;text-align:center;padding:14px 26px;border-radius:4px;border:5px solid;box-shadow:inset 0 0 0 3px #ffffff40,0 9px 0 #0b154030;line-height:1.02;overflow-wrap:anywhere;margin-inline:-6px}
-.bay{position:relative;height:486px;background:#0b1335;border:solid #c6cede;border-width:0 14px;overflow:hidden}
-.shutter{position:absolute;inset:0;z-index:2;border:0;padding:0;width:100%;cursor:pointer;background:repeating-linear-gradient(#8f9db4 0 2px,#e2e8f1 3px 7px,#c3ccda 8px 17px,#a1adc1 18px 21px);transition:transform 1.15s cubic-bezier(.6,.05,.25,1);color:var(--ink)}
-.shutter::after{content:"";position:absolute;inset:auto 0 0;height:26px;background:linear-gradient(#77849b,#b8c2d2 40%,#69768e)}.shutter span{position:absolute;z-index:1;left:50%;bottom:44px;translate:-50%;background:var(--sun);padding:12px 22px;border-radius:6px;font-weight:750;white-space:nowrap;box-shadow:0 3px 0 #0003}
-.open .shutter{transform:translateY(calc(-100% + 34px))}.open .shutter span{opacity:0}
-.kerb{height:22px;background:#c3cce0;margin-inline:-14px;border-bottom:8px solid #8f9bb8}
-.mini{position:absolute;inset:34px 0 0;background:var(--mb);color:var(--mt);display:flex;flex-direction:column}
-.mbar{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 16px;font-size:14px;font-weight:700;min-height:44px}.mbar span{flex:none}.mbar b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.mbody{flex:1;display:grid;min-height:0;position:relative}.mpic{background-size:cover;background-position:center;min-height:0}.mtxt{padding:18px;align-self:end;z-index:1}.mtxt h3{font:400 clamp(30px,4vw,44px)/1 var(--mf);margin-bottom:8px}.mtxt p{font-size:15px;line-height:1.4;max-width:30ch}
-.food .mpic,.food .mtxt{grid-area:1/1}.food .mpic{background-image:linear-gradient(#2a0d0500 25%,#2a0d05e6 82%),url(food.jpg)}.food .mtxt{color:#fff}
-.cafe .mbody{grid-template-columns:1fr 1fr}.cafe .mpic{order:2;background-image:url(coffee.jpg)}.cafe .mtxt{align-self:center}
-.beauty .mbody{grid-template-rows:1fr auto}.beauty .mpic{background-image:url(salon.jpg)}.beauty .mtxt{text-align:center}.beauty .mtxt p{margin:auto}
-.mnav{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#0002}.mnav button{border:0;min-height:50px;font-size:15px;font-weight:700;cursor:pointer;background:var(--mb);color:var(--mt)}.mnav button:first-child,.mnav [aria-expanded=true]{background:var(--ma);color:var(--mi)}
-.sheet{position:absolute;inset:auto 0 50px;z-index:3;background:#fff;color:var(--ink);padding:18px;box-shadow:0 -10px 30px #0004;font-size:15px}.sheet[hidden]{display:none}.sheet h4{margin:0 0 10px;font-size:18px}.slots{display:flex;flex-wrap:wrap;gap:8px}.slots button{border:2px solid var(--ink);background:#fff;border-radius:4px;min-height:44px;padding:6px 14px;font-weight:700;cursor:pointer}.sheet li{list-style:none;display:flex;justify-content:space-between;border-bottom:1px solid #0002;padding:8px 0}
-.note{background:var(--deep);color:#fff;font-size:14px}.note .wrap{padding-block:14px;display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:space-between}.note a{font-weight:700;font-size:16px;padding:8px 0;text-underline-offset:4px}
-@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr);gap:0}.pitch{padding:30px 0 6px}.pitch>p{font-size:17px;margin:14px 0 20px}fieldset{margin:16px 0}.pitch>.btn{width:100%}.bay{height:440px}.sign{min-height:84px}.front{padding-top:22px}}
-</style>
-<header class="nav"><div class="wrap"><a class="logo" href="#top">Panthera</a>
-<nav aria-label="Main"><a href="#features" data-bm="Fungsi">Features</a><a href="#prices" data-bm="Harga">Prices</a><a href="#cards" data-bm="Kad NFC">NFC cards</a><a href="#questions" data-bm="Soalan">Questions</a></nav>
-<div class="lang" role="group" aria-label="Language"><button id="en" aria-pressed="true">EN</button><button id="bm" aria-pressed="false">BM</button></div></div></header>
+<header id="head"><a class="logo" href="#top">PANTHERA</a><nav aria-label="Main"><a href="#work">Work</a><a href="#cards">Cards</a><a href="#prices">Prices</a><a class="wa" href="#">Contact</a></nav></header>
 <main id="top">
-<section class="hero"><div class="wrap">
-<div class="pitch"><h1 data-bm="Buka kedai anda di internet.">Open your shop online.</h1>
-<p data-bm="Taip nama perniagaan anda, angkat pintu gulung, dan lihat rupa laman web anda.">Type your business name, roll up the shutter, and see how your website could look.</p>
-<label for="shop" data-bm="Nama perniagaan anda">Your business name</label><input id="shop" maxlength="28" autocomplete="organization" value="Kedai Anda">
-<fieldset><legend data-bm="Jenis perniagaan">What kind of place is it?</legend><div class="kinds" id="kinds"><button data-k="food" data-bm="Restoran">Restaurant</button><button data-k="cafe" data-bm="Kafe">Cafe</button><button data-k="beauty" data-bm="Salon">Salon</button></div></fieldset>
-<button class="btn" id="roll">Roll up the shutter</button></div>
-<div class="front"><div class="sign" id="sign" aria-live="polite"></div><div class="bay" id="bay"><div class="mini" id="mini"></div><button class="shutter" id="shutter"><span data-bm="Angkat pintu">Pull me up</span></button></div><div class="kerb"></div></div>
-</div></section>
-<div class="note"><div class="wrap"><span data-bm="Contoh sahaja. Laman sebenar guna gambar, harga dan cerita anda sendiri.">This is a sample. Your real site uses your own photos, prices and story.</span><a class="wa" id="send" href="#" data-bm="Minta skrin pertama saya, percuma">Ask for my real first screen, free</a></div></div>
+<section class="hero" id="hero"><img class="still" src="panther-m.jpg" alt="A black panther staring straight at you from the dark" fetchpriority="high"><canvas id="gl" aria-hidden="true"></canvas>
+<div class="t"><h1>Hard to ignore.</h1><p>We design websites people remember. See yours before you pay.</p><div class="bs"><a class="b wa" href="#">See mine first</a><a class="b g" href="#work">View work</a></div></div></section>
 
-<style>
-.street{position:relative;background:#30261b;color:#fff;overflow:hidden}.street img{width:100%;height:min(78vw,720px);min-height:560px;object-fit:cover;object-position:50% 60%}.street::after{content:"";position:absolute;inset:0;background:linear-gradient(#1a120900 30%,#1a1209d9 88%)}
-.street div{position:absolute;z-index:1;inset:auto 0 0;padding-block:clamp(28px,5vw,60px)}.street h2{max-width:17ch;font-size:clamp(34px,5.6vw,66px)}.street p{max-width:52ch;margin-top:16px;font-size:18px}.street small{display:block;margin-top:18px;font-size:13px;opacity:.85}
-</style>
-<section class="street"><img src="beach-street.jpg" width="1200" height="787" loading="lazy" alt="Rickshaws and shophouses on Beach Street, Penang, around 1910"><div class="wrap"><h2 data-bm="Dulu, pelanggan jumpa anda sambil berjalan.">Customers used to find you by walking past.</h2><p data-bm="Sekarang mereka cari di telefon dahulu. Kalau mereka tak jumpa menu, waktu buka atau lokasi anda, mereka pergi ke kedai lain yang mudah dijumpai.">Now they check their phone first. If they can't find your menu, your hours or where you are, they go to the place that made it easy.</p><small data-bm="Beach Street, Pulau Pinang, sekitar 1910. Foto: C.J. Kleingrothe, koleksi KITLV.">Beach Street, Penang, around 1910. Photo: C.J. Kleingrothe, KITLV collection.</small></div></section>
+<section class="say"><p id="say">We find the one thing no competitor can copy about your business. Then we build the entire site around it.</p></section>
 
-<style>
-.feat{padding-block:clamp(64px,9vw,120px);background:#fff}.feat h2{max-width:16ch}.stairs{margin-top:44px;display:grid;gap:18px}
-.stair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:center;width:74%;padding:clamp(22px,3vw,36px);border-radius:6px;background:var(--sky)}.stair:nth-child(2){margin-left:13%;background:var(--sun)}.stair:nth-child(3){margin-left:26%;background:var(--deep);color:#fff}.stair p{margin-top:10px}
-.bit{background:#fff;color:var(--ink);border-radius:4px;padding:16px;font-size:15px}.week{display:grid;grid-template-columns:repeat(5,1fr);gap:5px;text-align:center}.week span{padding:9px 0;background:#eef2ff;border-radius:3px;font-variant-numeric:tabular-nums}.week .on{background:var(--wall);color:#fff;font-weight:700}.week .off{opacity:.38;text-decoration:line-through}.bit dl{margin:0;display:grid;grid-template-columns:1fr auto;gap:8px 16px}.bit dd{margin:0;font-weight:700}.flow{display:grid;gap:8px;text-align:center;font-weight:700}.flow span{padding:10px;border:2px solid var(--ink);border-radius:4px}.flow span:last-child{background:var(--sun)}
-.also{margin-top:36px;max-width:64ch}
-@media(max-width:820px){.stair{width:100%;margin-left:0!important;grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="feat" id="features"><div class="wrap"><h2 data-bm="Laman yang buat kerja, bukan hiasan.">A website that does some of the work.</h2>
-<div class="stairs">
-<div class="stair"><div><h3 data-bm="Tempahan">Booking</h3><p data-bm="Pelanggan pilih masa. Anda terima butirannya di WhatsApp, tanpa perlu bertanya berulang kali.">Customers pick a time. You get the details on WhatsApp, without ten messages back and forth.</p></div><div class="bit week" aria-hidden="true"><span>12:00</span><span class="off">12:30</span><span>1:00</span><span>1:30</span><span class="off">2:00</span><span>6:30</span><span class="on">7:00</span><span>7:30</span><span class="off">8:00</span><span>8:30</span></div></div>
-<div class="stair"><div><h3 data-bm="Senarai servis atau menu">Service list or menu</h3><p data-bm="Setiap servis ada harga dan tempoh, jadi orang datang sudah tahu apa yang mereka mahu.">Every service with its price and how long it takes, so people arrive knowing what they want.</p></div><div class="bit"><dl><dt data-bm="Potong & cuci, 45 min">Cut and wash, 45 min</dt><dd>RM45</dd><dt data-bm="Warna rambut, 2 jam">Hair colour, 2 hours</dt><dd>RM180</dd><dt data-bm="Rawatan, 30 min">Treatment, 30 min</dt><dd>RM70</dd></dl><p style="font-size:13px" data-bm="Harga contoh">Sample prices</p></div></div>
-<div class="stair"><div><h3 data-bm="Pesanan melalui POS anda">Ordering through your own POS</h3><p data-bm="Sudah guna POS dengan pesanan dalam talian? Kami sambungkan butang pesan terus ke sistem itu. Bayaran kekal di sana.">Already use a POS that takes online orders? We connect your order button straight to it. Payments stay in the system you know.</p></div><div class="bit flow"><span data-bm="Laman web anda">Your website</span><span data-bm="Butang Pesan Sekarang">Order now button</span><span data-bm="POS anda sendiri">Your own POS</span></div></div>
-</div><p class="also" data-bm="Setiap laman juga ada butang WhatsApp, peta, waktu buka, dan pilihan English atau Bahasa Melayu.">Every site also gets a WhatsApp button, a map, your opening hours, and a switch between English and Bahasa Melayu.</p></div></section>
+<section class="set" id="work" aria-label="Concept sites">
+<article class="c em"><img src="bar.jpg" loading="lazy" alt="Whisky glass with a sphere of ice, lit from behind"><div class="ui ember"><div class="in"><h2>Ember Room</h2><p>Twelve seats. One fire. Open until the last glass.</p>
+<div class="opt" data-g="n"><button aria-pressed="true">2 guests</button><button aria-pressed="false">4 guests</button><button aria-pressed="false">6 guests</button></div>
+<div class="opt" data-g="d"><button aria-pressed="false">Thursday</button><button aria-pressed="true">Friday</button><button aria-pressed="false">Saturday</button></div>
+<div class="opt" data-g="t"><button aria-pressed="false">7:00 pm</button><button aria-pressed="true">8:30 pm</button><button aria-pressed="false">10:00 pm</button></div>
+<button class="b" id="res">Reserve</button><p class="ok" id="ok" role="status"></p></div></div><p class="cap">Panthera concept. Booking, built in.</p></article>
+<article class="c scent"><img src="scent.jpg" loading="lazy" alt="Glass perfume bottle glowing on black stone"><div class="ui"><div class="in"><h2>Aurelle</h2><p>Amber, smoke and warm skin. Poured by hand in numbered bottles.</p>
+<div class="opt" data-g="m"><button data-p="RM 290" aria-pressed="false">30 ml</button><button data-p="RM 420" aria-pressed="true">50 ml</button><button data-p="RM 680" aria-pressed="false">100 ml</button></div>
+<button class="b" id="bag">Order, RM 420</button><p class="ok" id="ok2" role="status"></p></div></div><p class="cap">Panthera concept. Orders go to the shop's own POS.</p></article>
+<article class="c water"><img src="still.jpg" loading="lazy" alt="Concrete bathhouse with a blade of sunlight across dark water"><div class="ui"><h2>Stillwater</h2><div class="menu" id="menu"><button aria-pressed="true"><b>Float</b><span>60 min, RM 220</span></button><button aria-pressed="false"><b>Heat and cold</b><span>90 min, RM 280</span></button><button aria-pressed="false"><b>Deep tissue</b><span>75 min, RM 260</span></button><button aria-pressed="false"><b>The full day</b><span>5 hours, RM 890</span></button></div></div><p class="cap">Panthera concept. Services, times and prices at a glance.</p></article>
+</section>
 
-<style>
-.board{background:var(--deep);color:#fff;padding-block:clamp(60px,8vw,110px)}.board .top{display:flex;flex-wrap:wrap;gap:16px 60px;justify-content:space-between;align-items:end;margin-bottom:34px}.board .top p{max-width:42ch}
-.row{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,4.4fr) minmax(0,2.5fr) 200px;gap:14px 34px;align-items:center;padding:26px 0;border-top:2px solid #ffffff40}.row h3{font-size:clamp(28px,3vw,40px);font-weight:800;font-stretch:118%;letter-spacing:-.02em}.price{font-size:clamp(26px,2.6vw,34px);font-weight:800;color:var(--sun);font-variant-numeric:tabular-nums;white-space:nowrap}.price small{font-size:15px;font-weight:600;color:#fff}.row div p{font-size:15px;opacity:.9}
-.extra{border-top:2px solid #ffffff40;padding-top:30px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 40px}.extra b{display:block;font-size:18px}.extra p{font-size:16px}
-.row .btn{padding-inline:10px;white-space:nowrap}@media(max-width:900px){.row{grid-template-columns:minmax(0,1fr) auto;gap:8px 16px}.row .what{grid-column:1/-1;grid-row:2}.row .btn{grid-column:1/-1;margin-top:8px}.row>div:nth-child(3){text-align:right}.row h3{font-size:27px}.extra{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="board" id="prices"><div class="wrap"><div class="top"><h2 data-bm="Harga di papan.">Prices on the board.</h2><p data-bm="Bayar 50% untuk mula dan 50% selepas anda luluskan. Domain dibeli atas nama anda sendiri.">Pay 50% to start and 50% after you approve it. Your domain is bought separately, in your own name.</p></div><div id="rows"></div>
-<div class="extra"><p><b data-bm="Reka bentuk menu">Menu design</b>RM200 – RM400<br><span data-bm="Cetakan berasingan">Printing is separate</span></p><p><b data-bm="Segar semula logo">Logo refresh</b>RM400 – RM900</p><p><b data-bm="SEO, supaya mudah dicari">SEO, so people find you</b><span data-bm="Persediaan RM300 – RM600, kemudian RM350 – RM600 sebulan">Setup RM300 – RM600, then RM350 – RM600 a month</span></p></div></div></section>
+<section class="tap" id="cards"><img src="card.jpg" loading="lazy" alt="Matte black Panthera NFC card standing on a dark surface"><div class="in"><h2>One tap.</h2><p>A card on your counter. A phone touches it, and your page opens.</p>
+<div class="opt" id="plat"></div><div class="opt" id="qty"></div><div class="sum"><strong id="sum"></strong><a class="b" id="order" href="#">Order cards</a></div><p class="fine">RM15 delivery in Penang, free from 30 cards. Elsewhere, ask us. The card shown is a design render.</p></div></section>
 
-<style>
-.steps{padding-block:clamp(60px,8vw,110px);background:#fff}.steps ol{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:46px;border-top:6px solid var(--wall)}.steps li{padding:30px 24px 0 0;position:relative}.steps li::before{content:"";position:absolute;top:-15px;left:0;width:24px;height:24px;border-radius:50%;background:var(--sun);border:6px solid var(--wall)}.steps li p{margin-top:8px;max-width:28ch}
-@media(max-width:820px){.steps ol{grid-template-columns:minmax(0,1fr);border-top:0;border-left:6px solid var(--wall);margin-left:9px}.steps li{padding:0 0 28px 28px}.steps li::before{left:-15px;top:0}}
-</style>
-<section class="steps"><div class="wrap"><h2 data-bm="Anda lihat dahulu, baru bayar.">You see it before you pay.</h2><ol>
-<li><h3 data-bm="Hantar nama anda">Send us your name</h3><p data-bm="WhatsApp nama perniagaan dan apa yang anda jual.">WhatsApp your business name and what you sell.</p></li>
-<li><h3 data-bm="Lihat skrin pertama">See your first screen</h3><p data-bm="Kami bina secara percuma. Tak suka? Anda tak perlu bayar apa-apa.">We build it free. If you don't like it, you owe nothing.</p></li>
-<li><h3 data-bm="Setuju dan mula">Agree and start</h3><p data-bm="Skop dan harga ditulis jelas. Deposit 50%, kemudian kami bina.">Scope and price in writing. A 50% deposit, then we build.</p></li>
-<li><h3 data-bm="Luluskan dan buka">Approve and open</h3><p data-bm="Anda semak, luluskan, jelaskan baki, dan laman anda dibuka.">You review it, approve it, pay the balance, and your site opens.</p></li></ol></div></section>
+<section class="buy" id="prices"><div class="eye"><img src="eye.jpg" loading="lazy" alt="The panther's amber eye, close up"></div><div class="pick"><h2>Choose yours.</h2><div class="mod" id="mod"></div><div class="what" id="what" aria-live="polite"></div><a class="b" id="start" href="#"></a><p class="fine">Half to begin, half when you approve it. Your domain is bought separately, in your name.</p>
+<div class="more"><div><b>Menu design</b>from RM350</div><div><b>Logo refresh</b>from RM800</div><div><b>Search setup (SEO)</b>from RM600</div></div></div></section>
 
-<style>
-.cards{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--sun)}.cards figure{margin:0;overflow:clip;background:#fff;display:grid;place-content:center;padding:clamp(28px,5vw,70px);border-top:2px solid var(--sun)}.cards figcaption{font-size:14px;margin-top:52px;text-align:center}.stack{position:relative;width:min(340px,72vw);margin:24px auto 0;rotate:-4deg}.tag{position:relative;aspect-ratio:1;border-radius:26px;background:#fff;box-shadow:0 2px 0 #c4cbdc,0 22px 40px #0f1a4438;overflow:hidden;display:flex;flex-direction:column}.back{position:absolute;inset:0;background:repeating-linear-gradient(-45deg,#e4d7bd 0 16px,#d9caab 16px 32px);rotate:13deg;translate:22px 18px}.band{flex:1;padding:24px 26px;color:#fff;background:var(--c);display:flex;flex-direction:column;justify-content:center;transition:background .3s}.band span{font-size:19px;font-weight:600}.band b{font-size:clamp(34px,10vw,46px);font-weight:850;font-stretch:112%;letter-spacing:-.03em;line-height:1.05}.band i{font-style:normal;color:var(--sun);font-size:25px;letter-spacing:4px;margin-top:6px}.low{display:flex;justify-content:space-between;align-items:center;padding:20px 26px}.low p{font-weight:750;line-height:1.2}.low p svg{display:block;margin-bottom:6px}.low img{width:min(116px,26vw);height:auto}.calc{padding:clamp(40px,6vw,90px) clamp(18px,5vw,72px)}.calc>p{margin:16px 0 22px;max-width:46ch}.calc legend{font-weight:750;margin-bottom:8px}.pick{display:flex;flex-wrap:wrap;gap:8px}.pick button{border-color:var(--ink);color:var(--ink)}.pick [aria-pressed=true]{background:var(--ink);color:#fff}
-.calc label{display:flex;gap:12px;align-items:center;min-height:44px;font-weight:600}.calc input{width:22px;height:22px;accent-color:var(--ink)}.total{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;margin-top:20px}.total strong{font-size:46px;font-weight:850;font-stretch:118%;line-height:1}.calc .btn{background:var(--ink);color:#fff}
-@media(max-width:820px){.cards{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="cards" id="cards"><figure><div class="stack"><div class="tag back" aria-hidden="true"></div><div class="tag" id="tag"><div class="band"><span id="verb"></span><b id="brand"></b><i id="stars" aria-hidden="true">★★★★★</i></div><div class="low"><p><svg viewBox="0 0 48 48" width="52" height="52" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" aria-hidden="true"><path d="M12 18q5 6 0 12M20 13q9 11 0 22M28 8q13 16 0 32"/></svg><span data-bm="Sentuh atau imbas">Tap or scan</span></p><img src="qr.svg" width="116" height="116" alt="QR code that opens Panthera on Instagram"></div></div></div><figcaption data-bm="Contoh reka bentuk. Cuba imbas kodnya, ia membuka Instagram kami.">Sample design. Try scanning the code, it opens our Instagram.</figcaption></figure>
-<div class="calc"><h2 data-bm="Satu sentuhan, terus ke halaman anda.">One tap, straight to your page.</h2><p data-bm="Pelanggan sentuh kad dengan telefon atau imbas kod QR. Tak perlu cari nama anda.">Customers tap the card with their phone or scan the QR code. No searching for your name.</p>
-<fieldset><legend data-bm="Kad untuk apa?">Where should it open?</legend><div class="pick" id="plat"></div></fieldset><fieldset><legend data-bm="Berapa kad?">How many cards?</legend><div class="pick" id="qty"></div></fieldset>
-<label><input type="checkbox" id="ship"><span data-bm="Hantar dalam Pulau Pinang, RM15 (percuma dari 30 kad)">Deliver in Penang, RM15 (free from 30 cards)</span></label><p style="font-size:15px" data-bm="Luar Pulau Pinang? Tanya kos penghantaran di WhatsApp.">Outside Penang? Ask us for the delivery cost on WhatsApp.</p>
-<div class="total"><strong id="sum"></strong><a class="btn" id="order" href="#" data-bm="Tempah di WhatsApp">Order on WhatsApp</a></div></div></section>
+<section class="how"><div><h3>See it.</h3><p>Send your business name. We design your first screen, free. Not for you? You owe nothing.</p></div><div><h3>Approve it.</h3><p>Scope and price in writing before we build. Nothing goes live until you say so.</p></div><div><h3>Own it.</h3><p>The domain and the website are yours. If something we built breaks, we fix it.</p></div></section>
 
-<style>
-.faq{padding-block:clamp(60px,8vw,110px);background:var(--sky)}.faq .wrap{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:32px 70px}.faq details{border-top:2px solid var(--ink);padding:4px 0}.faq details:last-child{border-bottom:2px solid var(--ink)}.faq summary{cursor:pointer;font-weight:750;font-size:19px;padding:16px 0;min-height:44px}.faq details p{padding:0 0 20px;max-width:62ch}
-@media(max-width:820px){.faq .wrap{grid-template-columns:minmax(0,1fr)}}
-.end{background:repeating-linear-gradient(#8f9db4 0 2px,#e2e8f1 3px 9px,#c3ccda 10px 23px,#a1adc1 24px 28px);padding-block:clamp(60px,9vw,130px)}.plate{background:var(--wall);color:#fff;border:6px solid #fff;outline:3px solid var(--deep);border-radius:4px;max-width:820px;margin:auto;padding:clamp(28px,6vw,64px);text-align:center;box-shadow:0 16px 30px #0f1a4455}.plate p{margin:16px auto 26px;max-width:44ch;font-size:18px}.plate .num{margin:18px auto 0;font-size:16px}
-footer{background:var(--ink);color:#fff}footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;align-items:center;padding-block:28px;font-size:15px}footer a{display:inline-block;padding:8px 0;text-underline-offset:4px}
-</style>
-<section class="faq" id="questions"><div class="wrap"><h2 data-bm="Soalan biasa.">Fair questions.</h2><div>
-<details open><summary data-bm="Betul ke skrin pertama percuma?">Is the first screen really free?</summary><p data-bm="Ya. Kami bina, anda lihat. Kalau anda tak mahu teruskan, tiada bayaran.">Yes. We build it, you look at it. If you don't want to go ahead, there's nothing to pay.</p></details>
-<details><summary data-bm="Apa yang dikira sebagai satu perubahan percuma?">What counts as one free change?</summary><p data-bm="Satu suntingan kecil, seperti teks, gambar, harga atau warna. Halaman atau fungsi baharu disebut harga berasingan. Kalau sesuatu yang kami bina rosak, kami baiki dan ia tidak dikira.">One small edit, such as some text, a photo, a price or a colour. New pages and new features are quoted separately. If something we built breaks, we fix it and it doesn't use up a change.</p></details>
-<details><summary data-bm="Siapa pemilik domain?">Who owns the domain?</summary><p data-bm="Anda. Domain dibeli atas nama dan akaun anda, dan kami bantu anda menyambungkannya.">You do. It's bought in your name, in your own account, and we guide you through connecting it.</p></details>
-<details><summary data-bm="POS saya boleh disambung?">Will ordering work with my POS?</summary><p data-bm="Kalau POS anda ada halaman pesanan dalam talian, kami boleh pautkan laman anda kepadanya. Beritahu kami POS yang anda guna dan kami semak dahulu. Yuran POS dibayar terus kepada syarikat POS.">If your POS has an online ordering page, we can link your site to it. Tell us which one you use and we'll check first. Any POS fees go directly to the POS provider.</p></details>
-<details><summary data-bm="Saya di luar Pulau Pinang. Boleh?">I'm outside Penang. Can you still help?</summary><p data-bm="Boleh. Laman web boleh dibuat sepenuhnya melalui WhatsApp. Untuk kad NFC, tanya kami kos penghantaran.">Yes. Websites can be done fully over WhatsApp. For NFC cards, ask us for the delivery cost to your area.</p></details></div></div></section>
-<section class="end"><div class="wrap"><div class="plate"><h2 data-bm="Sedia untuk buka?">Ready to open?</h2><p data-bm="Hantar nama perniagaan anda. Kami balas dengan skrin pertama anda.">Send your business name. We'll reply with your first screen.</p><a class="btn wa" href="#" data-bm="WhatsApp Panthera">WhatsApp Panthera</a><p class="num">017-514 1880</p></div></div></section>
+<section class="end"><img src="eye.jpg" loading="lazy" alt=""><div><h2>Your move.</h2><div class="bs"><a class="b wa" href="#">WhatsApp us</a><a class="b g" href="https://instagram.com/panthera_ins">Instagram</a></div></div></section>
 </main>
-<footer><div class="wrap"><a class="logo" href="#top">Panthera</a><span data-bm="Studio laman web di Pulau Pinang">Web design studio in Penang</span><a href="https://instagram.com/panthera_ins">Instagram @panthera_ins</a></div></footer>
-
+<footer><span>Panthera</span><a class="wa" href="#">+60 17-514 1880</a><a href="https://instagram.com/panthera_ins">@panthera_ins</a><span class="cr">Panther photo: <a href="https://commons.wikimedia.org/wiki/File:Black_Panther_by_Bruce_McAdam.jpg">Bruce McAdam</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a>, relit by Panthera</span></footer>
 <script>
 {
-const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
-const wa=t=>'https://wa.me/60175141880?text='+encodeURIComponent(t);
-let bm=false,kind='food',plat=0,qty=1,sheet='',booked='',named=false;
-const L=(e,m)=>bm?m:e;
-const K={
- food:{font:'Lilita',size:46,sign:'background:#c8321f;color:#ffe9b0;border-color:#8c1d10',v:'--mb:#fff3dd;--mt:#4a160b;--ma:#c8321f;--mi:#fff;--mf:Lilita',h:['Come hungry.','Datang lapar.'],p:['Nasi lemak from early morning until it runs out.','Nasi lemak dari awal pagi sampai habis.'],list:['Menu','Menu'],book:['Book a table','Tempah meja'],slots:['12:30 PM','1:15 PM','7:00 PM'],items:[['Nasi lemak ayam','RM14'],['Mee goreng','RM10'],['Teh tarik','RM3']]},
- cafe:{font:'DMSerif',size:46,sign:'background:#1f3b33;color:#f6ead2;border-color:#d8b77a',v:'--mb:#f1ede6;--mt:#1f3b33;--ma:#1f3b33;--mi:#fff;--mf:DMSerif',h:['Stay for a second cup.','Duduk untuk cawan kedua.'],p:['Good coffee, slow mornings.','Kopi sedap, pagi yang santai.'],list:['Menu','Menu'],book:['Save a seat','Simpan tempat'],slots:['9:00 AM','11:30 AM','3:00 PM'],items:[['Flat white','RM13'],['Kopi O','RM6'],['Banana cake','RM12']]},
- beauty:{font:'Yeseva',size:42,sign:'background:#f3d9d6;color:#5b1f36;border-color:#5b1f36',v:'--mb:#fff7f5;--mt:#5b1f36;--ma:#5b1f36;--mi:#fff;--mf:Yeseva',h:['Your chair is ready.','Kerusi anda sudah sedia.'],p:['Pick a stylist, pick a time, walk in.','Pilih stylist, pilih masa, terus datang.'],list:['Services','Servis'],book:['Book a chair','Tempah slot'],slots:['10:30 AM','2:00 PM','5:30 PM'],items:[[['Cut and wash','Potong & cuci'],'RM45'],[['Hair colour','Warna rambut'],'RM180'],[['Treatment','Rawatan'],'RM70']]}};
-const P=[
- ['Essential','RM1,200',3,'One strong page: your story, service list or menu, hours, map and WhatsApp.','Satu halaman mantap: cerita anda, senarai servis atau menu, waktu buka, peta dan WhatsApp.'],
- ['Growth','RM1,800',5,'More pages, a full service list or menu, and booking built in.','Lebih banyak halaman, senarai servis atau menu penuh, dan sistem tempahan.'],
- ['Premium','RM3,500',7,'Everything in Growth, a one-of-a-kind design, and ordering linked to your own POS.','Semua dalam Growth, reka bentuk tersendiri, dan pesanan disambung ke POS anda.'],
- ['Bespoke','RM7,500',10,'Several branches, a bigger booking flow, or something you can\'t find anywhere else.','Beberapa cawangan, tempahan lebih besar, atau sesuatu yang tiada di tempat lain.']];
-const PL=['Google review','Facebook','Instagram','TikTok'],Q=[['1–2',32],['5–10',79],['15',129],['30',219,1],['50',329,1]];
-const name=()=>$('shop').value.trim()||L('Your Shop','Kedai Anda');
-function links(){
- const n=named?` My business is ${name()}.`:'',m=named?` Perniagaan saya ${name()}.`:'';
- document.querySelectorAll('.wa').forEach(a=>a.href=wa(L(`Hi Panthera!${n} I'd like to see my free first screen.`,`Hi Panthera!${m} Saya nak lihat skrin pertama percuma.`)));
-}
-function sign(){const k=K[kind],n=name(),s=$('sign');s.textContent=n;s.style.cssText=k.sign+`;font-family:${k.font},Georgia,serif;font-size:clamp(24px,${n.length>16?4.6:7}vw,${n.length>16?k.size-12:k.size+4}px)`;const b=document.querySelector('.mbar b');if(b)b.textContent=n;links()}
-function mini(){
- const k=K[kind],t=a=>a[bm?1:0],m=$('mini');m.className='mini '+kind;m.style.cssText=k.v;
- let s='';
- if(sheet=='book')s=booked?`<h4>${L('Saved for','Disimpan untuk')} ${booked}</h4><p>${L('On your real site, this booking lands in your WhatsApp. This is only a preview.','Di laman sebenar, tempahan ini masuk ke WhatsApp anda. Ini pratonton sahaja.')}</p>`:`<h4>${L('Pick a time','Pilih masa')}</h4><div class="slots">${k.slots.map(x=>`<button data-slot="${x}">${x}</button>`).join('')}</div>`;
- if(sheet=='list')s=`<ul>${k.items.map(([a,b])=>`<li><span>${Array.isArray(a)?t(a):a}</span><b>${b}</b></li>`).join('')}</ul>`;
- if(sheet=='order')s=`<h4>${L('Opens your own POS','Buka POS anda sendiri')}</h4><p>${L('Customers order and pay in the system you already use.','Pelanggan pesan dan bayar dalam sistem yang anda sudah guna.')}</p>`;
- const third=kind=='beauty'?['find',L('Find us','Lokasi')]:['order',L('Order','Pesan')];
- if(sheet=='find')s=`<h4>${L('Your map goes here','Peta anda di sini')}</h4><p>${L('Directions, parking and opening hours, one tap away.','Arah, parkir dan waktu buka, satu sentuhan sahaja.')}</p>`;
- m.innerHTML=`<div class="mbar"><b>${esc(name())}</b><span>${L('Open today','Buka hari ini')}</span></div><div class="mbody"><div class="mpic"></div><div class="mtxt"><h3>${t(k.h)}</h3><p>${t(k.p)}</p></div></div><div class="sheet" ${s?'':'hidden'}>${s}</div><div class="mnav">${[['book',t(k.book)],['list',t(k.list)],third].map(([i,x])=>`<button data-s="${i}" aria-expanded="${sheet==i}">${x}</button>`).join('')}</div>`;
-}
-function setOpen(o){$('bay').classList.toggle('open',o);$('mini').inert=!o;$('roll').textContent=o?L('Close the shutter','Tutup pintu'):L('Roll up the shutter','Angkat pintu');$('shutter').setAttribute('aria-label',o?L('Close the shutter','Tutup pintu'):L('Roll up the shutter','Angkat pintu'))}
-const isOpen=()=>$('bay').classList.contains('open');
-function kinds(){document.querySelectorAll('#kinds button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k==kind))}
-function rows(){$('rows').innerHTML=P.map(([n,p,c,e,m])=>`<div class="row"><h3>${n}</h3><p class="what">${L(e,m)}</p><div><div class="price">${n=='Bespoke'?`<small>${L('from','dari')}</small> `:''}${p}</div><p>${c} ${L('free changes','perubahan percuma')}</p></div><a class="btn" href="${wa(L(`Hi Panthera! I'm interested in the ${n} website (${p}).`,`Hi Panthera! Saya berminat dengan laman web ${n} (${p}).`))}">${L('Choose','Pilih')} ${n}</a></div>`).join('')}
-function calc(){
- $('plat').innerHTML=PL.map((x,i)=>`<button data-i="${i}" aria-pressed="${i==plat}">${x}</button>`).join('');
- $('qty').innerHTML=Q.map((x,i)=>`<button data-i="${i}" aria-pressed="${i==qty}">${x[0]}</button>`).join('');
- const c=[['Review us on','Beri ulasan di','Google','#2b4fc7',1],['Follow us on','Ikuti kami di','Facebook','#14419b'],['Follow us on','Ikuti kami di','Instagram','#b0216e'],['Watch us on','Tonton kami di','TikTok','#101010']][plat];$('verb').textContent=c[bm?1:0];$('brand').textContent=c[2];$('tag').style.setProperty('--c',c[3]);$('stars').style.display=c[4]?'':'none';
- const q=Q[qty],s=$('ship').checked,t=q[1]+(s&&!q[2]?15:0);$('sum').textContent='RM'+t;
- $('order').href=wa(`Hi Panthera! ${PL[plat]} NFC cards.\nQuantity: ${q[0]}\nDelivery in Penang: ${s?'yes':'no'}\nTotal: RM${t}`);
-}
-function lang(b){bm=b;document.documentElement.lang=b?'ms':'en';document.querySelectorAll('[data-bm]').forEach(e=>{e.dataset.en??=e.textContent;e.textContent=b?e.dataset.bm:e.dataset.en});$('en').setAttribute('aria-pressed',!b);$('bm').setAttribute('aria-pressed',b);all()}
-function all(){kinds();mini();sign();setOpen(isOpen());rows();calc()}
-$('en').onclick=()=>lang(false);$('bm').onclick=()=>lang(true);
-$('shop').oninput=()=>{named=!!$('shop').value.trim();sign()};
-$('shop').onfocus=()=>{if(!named)$('shop').value=''};$('shop').onblur=()=>{if(!named){$('shop').value='Kedai Anda';sign()}};
-$('shop').onkeydown=e=>{if(e.key=='Enter'){e.target.blur();setOpen(true);show()}};
-function show(){if(innerWidth<=820)document.querySelector('.front').scrollIntoView({block:'start'})}
-let timer;
-$('kinds').onclick=e=>{const b=e.target.closest('button');if(!b||b.dataset.k==kind)return;kind=b.dataset.k;sheet=booked='';kinds();const was=isOpen();setOpen(false);clearTimeout(timer);timer=setTimeout(()=>{mini();sign();setOpen(true)},was?1150:150)};
-$('roll').onclick=()=>{clearTimeout(timer);const o=!isOpen();setOpen(o);if(o)show()};$('shutter').onclick=()=>{clearTimeout(timer);setOpen(!isOpen())};
-$('mini').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.slot)booked=b.dataset.slot;else{sheet=sheet==b.dataset.s?'':b.dataset.s;booked=''}mini()};
-$('plat').onclick=e=>{const b=e.target.closest('button');if(b){plat=+b.dataset.i;calc()}};$('qty').onclick=e=>{const b=e.target.closest('button');if(b){qty=+b.dataset.i;calc()}};$('ship').onchange=calc;
-const start=()=>{lang(false);timer=setTimeout(()=>setOpen(true),700)};
-start();
+const $=i=>document.getElementById(i),wa=t=>'https://wa.me/60175141880?text='+encodeURIComponent(t);
+document.querySelectorAll('.wa').forEach(a=>a.href=wa("Hi Panthera, I'd like to see my first screen. My business is "));
+// header
+let last=0;addEventListener('scroll',()=>{const y=scrollY;$('head').classList.toggle('up',y>last&&y>200);$('head').classList.toggle('on',y>80);last=y},{passive:true});
+// lines light up as you read
+const say=$('say');say.innerHTML=say.textContent.split(' ').map(w=>`<span>${w}</span>`).join(' ');const W=[...say.children];
+const lit=()=>{const r=say.getBoundingClientRect(),k=(innerHeight*.82-r.top)/(r.height+innerHeight*.28);W.forEach((w,i)=>w.classList.toggle('l',i/W.length<k))};addEventListener('scroll',lit,{passive:true});lit();
+// concept sites
+document.querySelectorAll('.opt[data-g],#menu').forEach(g=>g.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;[...g.children].forEach(x=>x.setAttribute('aria-pressed',x==b));if(b.dataset.p)$('bag').textContent='Order, '+b.dataset.p;$('ok').textContent=$('ok2').textContent=''}));
+const v=g=>document.querySelector(`[data-g=${g}] [aria-pressed=true]`).textContent;
+$('res').onclick=()=>$('ok').textContent=`${v('n')}, ${v('d')} at ${v('t')}. On a real site, this lands in your WhatsApp.`;
+$('bag').onclick=()=>$('ok2').textContent=`${v('m')} selected. On a real site, your own POS checkout opens here.`;
+// cards
+const PL=['Google reviews','Facebook','Instagram','TikTok'],Q=[[5,120],[15,280],[30,480]];let pl=0,q=1;
+const cards=()=>{$('plat').innerHTML=PL.map((x,i)=>`<button data-i="${i}" aria-pressed="${i==pl}">${x}</button>`).join('');$('qty').innerHTML=Q.map((x,i)=>`<button data-i="${i}" aria-pressed="${i==q}">${x[0]} cards</button>`).join('');$('sum').textContent='RM'+Q[q][1];$('order').href=wa(`Hi Panthera, I'd like ${Q[q][0]} NFC cards for ${PL[pl]} (RM${Q[q][1]}).`)};
+$('plat').onclick=e=>{const b=e.target.closest('button');if(b){pl=+b.dataset.i;cards()}};$('qty').onclick=e=>{const b=e.target.closest('button');if(b){q=+b.dataset.i;cards()}};cards();
+// prices
+const P=[['Essential','RM1,500','One unforgettable page.',['Service list or menu with prices','WhatsApp, map and hours','3 free changes']],
+['Growth','RM2,800','A complete site that takes bookings while you work.',['Everything in Essential, across several pages','Booking built in','5 free changes']],
+['Premium','RM4,800','One idea, built only for you, on every screen.',['Everything in Growth','Custom imagery and motion','Ordering linked to your own POS','7 free changes']],
+['Bespoke','RM9,000','For several locations, or for something nobody has built yet.',['Everything in Premium','Designed and scoped with you','10 free changes']]];let p=1;
+const price=()=>{$('mod').innerHTML=P.map((x,i)=>`<button data-i="${i}" aria-pressed="${i==p}">${x[0]}<span>${i==3?'from ':''}${x[1]}</span></button>`).join('');const x=P[p];$('what').innerHTML=`<p>${x[2]}</p><ul>${x[3].map(l=>`<li>${l}</li>`).join('')}</ul>`;$('start').textContent='Start with '+x[0];$('start').href=wa(`Hi Panthera, I'm interested in ${x[0]} (${x[1]}). My business is `)};
+$('mod').onclick=e=>{const b=e.target.closest('button');if(b){p=+b.dataset.i;price();$('mod').children[p].focus({preventScroll:true})}};price();
+// the panther: a real photo, relit live
+const cv=$('gl'),gl=cv.getContext('webgl',{alpha:false,antialias:false});const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+if(gl&&!calm){
+ const sh=(t,s)=>{const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);return o},pr=gl.createProgram();
+ gl.attachShader(pr,sh(gl.VERTEX_SHADER,'attribute vec2 a;varying vec2 v;void main(){v=vec2(a.x,-a.y)*.5+.5;gl_Position=vec4(a,0,1);}'));
+ gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,`precision highp float;varying vec2 v;uniform sampler2D C,N;uniform vec4 R;uniform vec2 S,L;uniform float T,O;
+ void main(){vec2 px=v*S,u=(px-R.xy)/R.zw;vec3 c=vec3(0);
+ if(u.x>0.&&u.x<1.&&u.y>0.&&u.y<1.){vec3 r=texture2D(N,u).rgb;vec2 lu=(L-R.xy)/R.zw;vec2 w=u-(lu-.5)*(r.b-.45)*.014;r=texture2D(N,w).rgb;vec3 t=texture2D(C,w).rgb;
+ vec3 n=normalize(vec3(r.r*2.-1.,r.g*2.-1.,.55));vec3 d=vec3((L-px)/R.w,.42);d.y=-d.y;float q=length(d.xy);float l=max(dot(n,normalize(d)),0.);
+ float a=1./(1.+q*q*3.4);float lum=dot(t,vec3(.33));float e=smoothstep(.10,.26,max(t.r,t.g)-t.b);
+ vec3 k=t*(.10+2.15*pow(l,1.25)*a)*T+pow(lum,1.3)*vec3(.85,.93,1.)*pow(l,18.)*a*.25*T;
+ c=mix(k,t*1.25*O,e);float f=smoothstep(0.,.10,u.x)*smoothstep(0.,.05,u.y)*smoothstep(1.,.86,u.y);c*=mix(f,1.,e);}
+ c+=(fract(sin(dot(px,vec2(12.98,78.23)))*43758.5)-.5)*.012;gl_FragColor=vec4(c,1);}`));
+ gl.linkProgram(pr);gl.useProgram(pr);
+ if(gl.getProgramParameter(pr,gl.LINK_STATUS)){
+ gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);const a=gl.getAttribLocation(pr,'a');gl.enableVertexAttribArray(a);gl.vertexAttribPointer(a,2,gl.FLOAT,false,0,0);
+ const U=n=>gl.getUniformLocation(pr,n),u={C:U('C'),N:U('N'),R:U('R'),S:U('S'),L:U('L'),T:U('T'),O:U('O')};
+ const tex=(i,src)=>new Promise((ok,no)=>{const m=new Image;m.onload=()=>{gl.activeTexture(gl.TEXTURE0+i);gl.bindTexture(gl.TEXTURE_2D,gl.createTexture());gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,m);for(const[k,x]of[[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE],[gl.TEXTURE_MIN_FILTER,gl.LINEAR]])gl.texParameteri(gl.TEXTURE_2D,k,x);ok()};m.onerror=no;m.src=src});
+ let w,h,s,rect,seen=true,mx=null,my=null,lx=0,ly=0,t0;
+ const fit=()=>{s=Math.min(devicePixelRatio||1,1.75);w=cv.clientWidth;h=cv.clientHeight;cv.width=w*s;cv.height=h*s;gl.viewport(0,0,cv.width,cv.height);const A=2802/1694;
+  if(w>860){const ih=Math.max(h*1.1,w*.66/A*1.02),iw=ih*A;rect=[w-iw+iw*.075,h*.02,iw,ih]}else{const iw=w*1.62,ih=iw/A;rect=[w*.5-iw*.665,h*.09,iw,ih]}};
+ const hero=$('hero');hero.addEventListener('pointermove',e=>{const b=hero.getBoundingClientRect();mx=e.clientX-b.left;my=e.clientY-b.top;t0m=performance.now()});let t0m=-1e9;
+ new IntersectionObserver(e=>{const on=e[0].isIntersecting;if(on&&!seen){seen=true;requestAnimationFrame(draw)}seen=on}).observe(hero);
+ const draw=n=>{if(!seen)return;t0??=n;const t=(n-t0)/1000,ease=x=>{x=Math.min(Math.max(x,0),1);return x*x*(3-2*x)};
+  const fx=rect[0]+rect[2]*.62,fy=rect[1]+rect[3]*.42;let gx=fx+Math.sin(t*.45+2.2)*rect[2]*.30,gy=fy+Math.cos(t*.33)*rect[3]*.26-rect[3]*.12;
+  if(n-t0m<4500){gx=mx;gy=my}lx+=(gx-lx)*.055;ly+=(gy-ly)*.055;if(t<.05){lx=gx;ly=gy}
+  gl.uniform4f(u.R,...rect.map(x=>x*s));gl.uniform2f(u.S,cv.width,cv.height);gl.uniform2f(u.L,lx*s,ly*s);gl.uniform1f(u.T,ease((t-1.1)/2.4));gl.uniform1f(u.O,ease((t-.2)/.9)*(1-.92*Math.exp(-Math.pow((t%7.3-5.4)/.09,2))));gl.drawArrays(gl.TRIANGLES,0,3);requestAnimationFrame(draw)};
+ Promise.all([tex(0,innerWidth>860?'panther.jpg':'panther-m.jpg'),tex(1,'relief.png')]).then(()=>{gl.uniform1i(u.C,0);gl.uniform1i(u.N,1);fit();addEventListener('resize',fit);document.querySelector('.still').style.visibility='hidden';requestAnimationFrame(draw)}).catch(()=>cv.remove());
+ }else cv.remove()
+}else cv.remove();
 }
 </script></body></html>
