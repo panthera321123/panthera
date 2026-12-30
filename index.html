@@ -3,7 +3,7 @@
 <meta name="description" content="Panthera designs websites that are hard to ignore. See the first screen of yours before you pay.">
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#000000">
 <link rel="canonical" href="https://panthera321123.github.io/panthera/"><link rel="icon" href="favicon.svg">
-<meta property="og:type" content="website"><meta property="og:title" content="Panthera. Hard to ignore."><meta property="og:description" content="See the first screen of your website before you pay."><meta property="og:url" content="https://panthera321123.github.io/panthera/"><meta property="og:image" content="https://panthera321123.github.io/panthera/preview-2.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website"><meta property="og:title" content="Panthera. Hard to ignore."><meta property="og:description" content="See the first screen of your website before you pay."><meta property="og:url" content="https://panthera321123.github.io/panthera/"><meta property="og:image" content="https://panthera321123.github.io/panthera/preview-3.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="sans.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 @font-face{font-family:Sans;src:url(sans.woff2) format("woff2");font-weight:400 700;font-stretch:75% 100%;font-display:swap}
@@ -19,8 +19,8 @@ h1,h2{font-weight:500;letter-spacing:-.035em;line-height:1;text-wrap:balance}h1{
 .bs{display:flex;flex-wrap:wrap;gap:12px}:focus-visible{outline:2px solid #fff;outline-offset:4px}
 header{position:fixed;inset:0 0 auto;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:18px var(--x);transition:transform .4s,background .4s}header.up{transform:translateY(-110%)}header.on{background:linear-gradient(#000c,#0000)}
 .logo{font-weight:600;font-size:16px;letter-spacing:.34em;padding:10px 0}header nav{display:flex;gap:clamp(18px,2.4vw,36px);font-size:15px;font-weight:500}header nav a{padding:10px 0}header nav a:hover{opacity:.65}
-.hero{position:relative;height:100svh;min-height:600px;overflow:hidden}.hero canvas,.hero .still{position:absolute;inset:0;width:100%;height:100%}.still{object-fit:cover;object-position:70% 30%}
-.hero .t{position:absolute;left:var(--x);right:var(--x);bottom:clamp(38px,7vh,84px);z-index:2;opacity:0;animation:in 1.6s 1.5s forwards}.hero p{font-size:clamp(17px,1.4vw,21px);margin:18px 0 28px;color:#d6d8db;max-width:34ch}@keyframes in{to{opacity:1}}
+.hero{position:relative;height:100svh;min-height:600px;overflow:hidden}.hero canvas,.hero .still{position:absolute;inset:0;width:100%;height:100%}.still{object-fit:cover;object-position:70% 50%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(#0000 55%,#000b);pointer-events:none}.hero .t{position:absolute;left:var(--x);right:var(--x);bottom:clamp(38px,7vh,84px);z-index:2;opacity:0;animation:in 1.4s .7s forwards}.hero p{font-size:clamp(17px,1.4vw,21px);margin:18px 0 28px;color:#d6d8db;max-width:34ch}@keyframes in{to{opacity:1}}
 .say{padding:clamp(130px,24vh,280px) var(--x);max-width:1500px;margin:auto}.say p{font-size:clamp(33px,5vw,78px);line-height:1.1;letter-spacing:-.03em;font-weight:500;text-wrap:balance}.say span{color:#ffffff2e;transition:color .5s}.say span.l{color:#fff}
 .set{position:relative}.c{position:sticky;top:0;height:100svh;min-height:640px;overflow:hidden;background:#000}.c>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .cap{position:absolute;right:var(--x);bottom:22px;z-index:3;font-size:13px;color:#fffc}
@@ -30,12 +30,12 @@ header{position:fixed;inset:0 0 auto;z-index:50;display:flex;justify-content:spa
 .scent .ui{justify-content:center}.scent h2{font:400 clamp(64px,11.5vw,196px)/.86 Italiana,Georgia,serif;letter-spacing:-.02em}.scent .in{max-width:560px}.scent .in>p{margin:22px 0 24px;color:#e9d2c0;max-width:36ch}.scent .b{background:#e9a273;color:#1c0c03}
 .water{color:#fff}.water .ui{justify-content:space-between;background:linear-gradient(#00000040,#0000 30%,#0000 45%,#0009)}.water h2{font-weight:400;font-stretch:75%;font-size:clamp(54px,8.6vw,146px);letter-spacing:-.05em;text-align:center}.menu{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 clamp(18px,3vw,56px)}.menu button{text-align:left;padding:14px 0 18px;border-top:1px solid #ffffff66;opacity:.72;transition:opacity .3s}.menu button:hover,.menu [aria-pressed=true]{opacity:1;border-color:#fff}.menu b{display:block;font-weight:500;font-size:19px}.menu span{font-size:14px}
 .tap{position:relative;min-height:100svh;display:grid;align-items:end;overflow:hidden}.tap>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:translateX(17%)}.tap::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#000 17%,#0000 48%),linear-gradient(#0000 70%,#000b)}.tap .in{position:relative;z-index:2;padding:110px var(--x) 70px;max-width:640px}.tap .in>p{margin:18px 0 24px;color:#d6d8db;font-size:18px;max-width:38ch}.tap .sum{display:flex;align-items:center;flex-wrap:wrap;gap:16px 26px;margin-top:14px}.sum strong{font-size:34px;font-weight:500;letter-spacing:-.03em}.fine{font-size:13px;color:var(--dim);margin-top:16px}
-.buy{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);background:#000}.eye{position:sticky;top:0;height:100svh;overflow:hidden}.eye img{width:100%;height:100%;object-fit:cover;object-position:60% 50%}.eye::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0000 60%,#000),linear-gradient(#000 0,#0000 18% 82%,#000)}
+.buy{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);background:#000}.eye{position:sticky;top:0;height:100svh;overflow:hidden}.eye canvas{display:block;width:100%;height:100%}.eye::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0000 60%,#000),linear-gradient(#000 0,#0000 18% 82%,#000)}
 .pick{padding:130px var(--x) 90px clamp(20px,2.5vw,40px);min-height:100svh}.pick h2{font-size:clamp(40px,4.6vw,70px)}.mod{margin:44px 0 0}.mod button{display:flex;justify-content:space-between;align-items:baseline;width:100%;padding:19px 0;border-top:1px solid #ffffff2b;text-align:left;font-size:clamp(22px,2vw,28px);letter-spacing:-.02em;font-weight:500;color:#ffffff75;transition:color .25s}.mod button:last-child{border-bottom:1px solid #ffffff2b}.mod button:hover,.mod [aria-pressed=true]{color:#fff}.mod span{font-variant-numeric:tabular-nums}
 .what{min-height:236px;padding:28px 0}.what p{font-size:18px;color:#d6d8db;max-width:42ch}.what li{padding:6px 0;color:var(--dim)}.what ul{margin-top:14px}
 .more{margin-top:54px;font-size:15px;color:var(--dim)}.more div{display:flex;justify-content:space-between;gap:20px;padding:9px 0}.more b{font-weight:500;color:#fff}
 .how{padding:clamp(110px,18vh,200px) var(--x);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px clamp(28px,5vw,90px)}.how h3{font-size:clamp(30px,3.2vw,50px);font-weight:500;letter-spacing:-.03em;line-height:1.05}.how p{margin-top:14px;color:var(--dim);font-size:17px;max-width:32ch}
-.end{position:relative;height:100svh;min-height:560px;overflow:hidden;display:grid;place-content:end center;text-align:center;padding:0 var(--x) 12vh}.end>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}.end::after{content:"";position:absolute;inset:0;background:linear-gradient(#000 0,#0000 25%,#0003 50%,#000 96%)}.end div{position:relative;z-index:2}.end .bs{justify-content:center;margin-top:28px}
+.end{position:relative;height:100svh;min-height:560px;overflow:hidden;display:grid;place-content:end center;text-align:center;padding:0 var(--x) 12vh}.end canvas{position:absolute;inset:0;width:100%;height:100%}.end::after{content:"";position:absolute;inset:0;background:linear-gradient(#000 0,#0000 18% 48%,#000c 82%,#000)}.end div{position:relative;z-index:2}.end .bs{justify-content:center;margin-top:28px}
 footer{padding:34px var(--x) 40px;display:flex;flex-wrap:wrap;gap:10px 34px;font-size:13px;color:#8f9399}footer a:hover{color:#fff}footer .cr{margin-left:auto}
 @media(max-width:860px){header nav a:first-child{display:none}.logo{font-size:14px}.hero .t .b,.end .b{flex:1}.cap{left:var(--x);right:auto;bottom:16px}.ui{padding-bottom:52px}
 .ember{background:linear-gradient(#0000 20%,#000d 62%)}.c.em>img{object-position:9% 50%;height:66%}.opt{gap:0 20px;margin-bottom:6px}.ember .in>p{margin:12px 0 14px}
@@ -47,7 +47,7 @@ footer{padding:34px var(--x) 40px;display:flex;flex-wrap:wrap;gap:10px 34px;font
 </style></head><body>
 <header id="head"><a class="logo" href="#top">PANTHERA</a><nav aria-label="Main"><a href="#work">Work</a><a href="#cards">Cards</a><a href="#prices">Prices</a><a class="wa" href="#">Contact</a></nav></header>
 <main id="top">
-<section class="hero" id="hero"><img class="still" src="panther-m.jpg" alt="A black panther staring straight at you from the dark" fetchpriority="high"><canvas id="gl" aria-hidden="true"></canvas>
+<section class="hero" id="hero"><img class="still" src="still4d.jpg" alt=""><canvas id="g1" role="img" aria-label="A glass hypercube slowly folding through the fourth dimension"></canvas>
 <div class="t"><h1>Hard to ignore.</h1><p>We design websites people remember. See yours before you pay.</p><div class="bs"><a class="b wa" href="#">See mine first</a><a class="b g" href="#work">View work</a></div></div></section>
 
 <section class="say"><p id="say">We find the one thing no competitor can copy about your business. Then we build the entire site around it.</p></section>
@@ -67,14 +67,15 @@ footer{padding:34px var(--x) 40px;display:flex;flex-wrap:wrap;gap:10px 34px;font
 <section class="tap" id="cards"><img src="card.jpg" loading="lazy" alt="Matte black Panthera NFC card standing on a dark surface"><div class="in"><h2>One tap.</h2><p>A card on your counter. A phone touches it, and your page opens.</p>
 <div class="opt" id="plat"></div><div class="opt" id="qty"></div><div class="sum"><strong id="sum"></strong><a class="b" id="order" href="#">Order cards</a></div><p class="fine">RM15 delivery in Penang, free from 30 cards. Elsewhere, ask us. The card shown is a design render.</p></div></section>
 
-<section class="buy" id="prices"><div class="eye"><img src="eye.jpg" loading="lazy" alt="The panther's amber eye, close up"></div><div class="pick"><h2>Choose yours.</h2><div class="mod" id="mod"></div><div class="what" id="what" aria-live="polite"></div><a class="b" id="start" href="#"></a><p class="fine">Half to begin, half when you approve it. Your domain is bought separately, in your name.</p>
+<section class="buy" id="prices"><div class="eye"><canvas id="g2" aria-hidden="true"></canvas></div><div class="pick"><h2>Choose yours.</h2><div class="mod" id="mod"></div><div class="what" id="what" aria-live="polite"></div><a class="b" id="start" href="#"></a><p class="fine">Half to begin, half when you approve it. Your domain is bought separately, in your name.</p>
 <div class="more"><div><b>Menu design</b>from RM350</div><div><b>Logo refresh</b>from RM800</div><div><b>Search setup (SEO)</b>from RM600</div></div></div></section>
 
 <section class="how"><div><h3>See it.</h3><p>Send your business name. We design your first screen, free. Not for you? You owe nothing.</p></div><div><h3>Approve it.</h3><p>Scope and price in writing before we build. Nothing goes live until you say so.</p></div><div><h3>Own it.</h3><p>The domain and the website are yours. If something we built breaks, we fix it.</p></div></section>
 
-<section class="end"><img src="eye.jpg" loading="lazy" alt=""><div><h2>Your move.</h2><div class="bs"><a class="b wa" href="#">WhatsApp us</a><a class="b g" href="https://instagram.com/panthera_ins">Instagram</a></div></div></section>
+<section class="end"><canvas id="g3" aria-hidden="true"></canvas><div><h2>Your move.</h2><div class="bs"><a class="b wa" href="#">WhatsApp us</a><a class="b g" href="https://instagram.com/panthera_ins">Instagram</a></div></div></section>
 </main>
-<footer><span>Panthera</span><a class="wa" href="#">+60 17-514 1880</a><a href="https://instagram.com/panthera_ins">@panthera_ins</a><span class="cr">Panther photo: <a href="https://commons.wikimedia.org/wiki/File:Black_Panther_by_Bruce_McAdam.jpg">Bruce McAdam</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a>, relit by Panthera</span></footer>
+<footer><span>Panthera</span><a class="wa" href="#">+60 17-514 1880</a><a href="https://instagram.com/panthera_ins">@panthera_ins</a><span class="cr">Hard to ignore.</span></footer>
+<script src="fold.js"></script>
 <script>
 {
 const $=i=>document.getElementById(i),wa=t=>'https://wa.me/60175141880?text='+encodeURIComponent(t);
@@ -100,35 +101,9 @@ const P=[['Essential','RM1,500','One unforgettable page.',['Service list or menu
 ['Bespoke','RM9,000','For several locations, or for something nobody has built yet.',['Everything in Premium','Designed and scoped with you','10 free changes']]];let p=1;
 const price=()=>{$('mod').innerHTML=P.map((x,i)=>`<button data-i="${i}" aria-pressed="${i==p}">${x[0]}<span>${i==3?'from ':''}${x[1]}</span></button>`).join('');const x=P[p];$('what').innerHTML=`<p>${x[2]}</p><ul>${x[3].map(l=>`<li>${l}</li>`).join('')}</ul>`;$('start').textContent='Start with '+x[0];$('start').href=wa(`Hi Panthera, I'm interested in ${x[0]} (${x[1]}). My business is `)};
 $('mod').onclick=e=>{const b=e.target.closest('button');if(b){p=+b.dataset.i;price();$('mod').children[p].focus({preventScroll:true})}};price();
-// the panther: a real photo, relit live
-const cv=$('gl'),gl=cv.getContext('webgl',{alpha:false,antialias:false});const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
-if(gl&&!calm){
- const sh=(t,s)=>{const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);return o},pr=gl.createProgram();
- gl.attachShader(pr,sh(gl.VERTEX_SHADER,'attribute vec2 a;varying vec2 v;void main(){v=vec2(a.x,-a.y)*.5+.5;gl_Position=vec4(a,0,1);}'));
- gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,`precision highp float;varying vec2 v;uniform sampler2D C,N;uniform vec4 R;uniform vec2 S,L;uniform float T,O;
- void main(){vec2 px=v*S,u=(px-R.xy)/R.zw;vec3 c=vec3(0);
- if(u.x>0.&&u.x<1.&&u.y>0.&&u.y<1.){vec3 r=texture2D(N,u).rgb;vec2 lu=(L-R.xy)/R.zw;vec2 w=u-(lu-.5)*(r.b-.45)*.014;r=texture2D(N,w).rgb;vec3 t=texture2D(C,w).rgb;
- vec3 n=normalize(vec3(r.r*2.-1.,r.g*2.-1.,.55));vec3 d=vec3((L-px)/R.w,.42);d.y=-d.y;float q=length(d.xy);float l=max(dot(n,normalize(d)),0.);
- float a=1./(1.+q*q*3.4);float lum=dot(t,vec3(.33));float e=smoothstep(.10,.26,max(t.r,t.g)-t.b);
- vec3 k=t*(.10+2.15*pow(l,1.25)*a)*T+pow(lum,1.3)*vec3(.85,.93,1.)*pow(l,18.)*a*.25*T;
- c=mix(k,t*1.25*O,e);float f=smoothstep(0.,.10,u.x)*smoothstep(0.,.05,u.y)*smoothstep(1.,.86,u.y);c*=mix(f,1.,e);}
- c+=(fract(sin(dot(px,vec2(12.98,78.23)))*43758.5)-.5)*.012;gl_FragColor=vec4(c,1);}`));
- gl.linkProgram(pr);gl.useProgram(pr);
- if(gl.getProgramParameter(pr,gl.LINK_STATUS)){
- gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);const a=gl.getAttribLocation(pr,'a');gl.enableVertexAttribArray(a);gl.vertexAttribPointer(a,2,gl.FLOAT,false,0,0);
- const U=n=>gl.getUniformLocation(pr,n),u={C:U('C'),N:U('N'),R:U('R'),S:U('S'),L:U('L'),T:U('T'),O:U('O')};
- const tex=(i,src)=>new Promise((ok,no)=>{const m=new Image;m.onload=()=>{gl.activeTexture(gl.TEXTURE0+i);gl.bindTexture(gl.TEXTURE_2D,gl.createTexture());gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,m);for(const[k,x]of[[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE],[gl.TEXTURE_MIN_FILTER,gl.LINEAR]])gl.texParameteri(gl.TEXTURE_2D,k,x);ok()};m.onerror=no;m.src=src});
- let w,h,s,rect,seen=true,mx=null,my=null,lx=0,ly=0,t0;
- const fit=()=>{s=Math.min(devicePixelRatio||1,1.75);w=cv.clientWidth;h=cv.clientHeight;cv.width=w*s;cv.height=h*s;gl.viewport(0,0,cv.width,cv.height);const A=2802/1694;
-  if(w>860){const ih=Math.max(h*1.1,w*.66/A*1.02),iw=ih*A;rect=[w-iw+iw*.075,h*.02,iw,ih]}else{const iw=w*1.62,ih=iw/A;rect=[w*.5-iw*.665,h*.09,iw,ih]}};
- const hero=$('hero');hero.addEventListener('pointermove',e=>{const b=hero.getBoundingClientRect();mx=e.clientX-b.left;my=e.clientY-b.top;t0m=performance.now()});let t0m=-1e9;
- new IntersectionObserver(e=>{const on=e[0].isIntersecting;if(on&&!seen){seen=true;requestAnimationFrame(draw)}seen=on}).observe(hero);
- const draw=n=>{if(!seen)return;t0??=n;const t=(n-t0)/1000,ease=x=>{x=Math.min(Math.max(x,0),1);return x*x*(3-2*x)};
-  const fx=rect[0]+rect[2]*.62,fy=rect[1]+rect[3]*.42;let gx=fx+Math.sin(t*.45+2.2)*rect[2]*.30,gy=fy+Math.cos(t*.33)*rect[3]*.26-rect[3]*.12;
-  if(n-t0m<4500){gx=mx;gy=my}lx+=(gx-lx)*.055;ly+=(gy-ly)*.055;if(t<.05){lx=gx;ly=gy}
-  gl.uniform4f(u.R,...rect.map(x=>x*s));gl.uniform2f(u.S,cv.width,cv.height);gl.uniform2f(u.L,lx*s,ly*s);gl.uniform1f(u.T,ease((t-1.1)/2.4));gl.uniform1f(u.O,ease((t-.2)/.9)*(1-.92*Math.exp(-Math.pow((t%7.3-5.4)/.09,2))));gl.drawArrays(gl.TRIANGLES,0,3);requestAnimationFrame(draw)};
- Promise.all([tex(0,innerWidth>860?'panther.jpg':'panther-m.jpg'),tex(1,'relief.png')]).then(()=>{gl.uniform1i(u.C,0);gl.uniform1i(u.N,1);fit();addEventListener('resize',fit);document.querySelector('.still').style.visibility='hidden';requestAnimationFrame(draw)}).catch(()=>cv.remove());
- }else cv.remove()
-}else cv.remove();
+// live 4D: move the pointer or scroll to turn it
+if(fold($('g1'),{t:6.35,trail:2.9,gain:1,d:[.34,.06,3.7],m:[.06,.24,1.55]}))document.querySelector('.still').remove();else $('g1').remove();
+fold($('g2'),{t:2.75,trail:2.4,gain:.9,d:[-.04,0,3.3],m:[0,0,1.6],speed:.12});
+fold($('g3'),{t:1.6,trail:3.6,gain:.75,d:[0,.12,4.3],m:[0,.14,1.9],speed:.12});
 }
 </script></body></html>
