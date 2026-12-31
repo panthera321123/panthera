@@ -58,3 +58,30 @@ const DEMOS=[
  {id:'offbeat',n:'Offbeat',t:'Members and creators',h:'Publish here, it appears there',f:['bm'],b:'portal'}];
 const feat=id=>FEATURES.flatMap(g=>g[1]).find(f=>f[0]==id);
 const waLink=t=>`https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
+// Add-ons for build/. Prices in RM, one time. in: first package that already includes it. max: how many can be added. from: a starting price. q: quoted.
+const ADDONS=[
+ ['More website',[
+  {id:'page',n:'Extra page',d:'Designed for its own job, not copied from another page.',p:550,max:10,not:3},
+  {id:'chg',n:'3 more free changes',d:'For people who like to polish.',p:300,not:3},
+  {id:'move',n:'Move your old website over',d:'We bring your words and pictures across and tidy them up.',p:450}]],
+ ['Orders and looks',[
+  {id:'pos',n:'Orders through your own POS',d:'The order button opens your POS ordering page, if your POS has one.',p:900,in:2,t:'spill/#build'},
+  {id:'look',n:'Pictures and motion made for you',d:'Nobody else gets the same ones.',p:1000,in:2,t:'plumb/#top'}]],
+ ['Signature features',[
+  {id:'seat',n:'Choose your exact seat',d:'Your own room, seen from above.',p:1200,sig:1,t:'ember/#seats'},
+  {id:'build',n:'Build your own drink or dish',d:'The screen changes with every choice.',p:1200,sig:1,t:'spill/#build'},
+  {id:'shade',n:'Try a colour before you book',d:'Hair, paint or fabric.',p:1200,sig:1,t:'strand/#colour'},
+  {id:'spin',n:'Spin a product, add a name',d:'All the way round, engraving included.',p:1200,sig:1,t:'aurelle/#top'},
+  {id:'touch',n:'A picture that reacts to touch',d:'Water that ripples, light that moves.',p:1200,sig:1,t:'stillwater/#top'}]],
+ ['Words and pictures',[
+  {id:'copy',n:'We write all the words',d:'In English and Bahasa Malaysia. You check them before launch.',p:650},
+  {id:'photo',n:'Clean up 20 of your photos',d:'Brighter, straighter and matching. Still your real photos.',p:280,max:5},
+  {id:'items',n:'Add 25 more menu items or products',d:'Names, prices and photos, typed in for you.',p:250,max:8},
+  {id:'menu',n:'Menu design',d:'Design only. Printing is separate.',p:350,from:1},
+  {id:'logo',n:'Logo refresh',d:'Your logo, cleaned up and ready for every size.',p:800,from:1}]],
+ ['Getting found',[
+  {id:'seo',n:'Google search setup (SEO)',d:'Goes beyond the basics in every package. Nobody can honestly promise first place.',p:600,from:1},
+  {id:'cards',n:'5 tap cards',d:'Customers tap their phone and your Google reviews or socials open.',p:120,max:3}]],
+ ['The big ones',[
+  {id:'store',n:'Online store',d:'Bag, checkout and stock.',q:1,t:'aurelle/#top'},
+  {id:'portal',n:'Logins, dashboard and database',d:'For members, staff or creators.',q:1,t:'offbeat/#top'}]]];

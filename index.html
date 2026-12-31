@@ -79,7 +79,7 @@ footer a{display:inline-flex;align-items:center;min-height:44px}.logo{min-height
 
 <section class="buy" id="prices"><div class="head"><h2>Prices.</h2><p>Half to start, half when you approve it. Your web address is bought separately, in your name.</p></div><div class="plans" id="plans"></div>
 <div class="extra"><span>Menu design&nbsp;<b>from RM350</b></span><span>Logo refresh&nbsp;<b>from RM800</b></span><span>Google search setup (SEO)&nbsp;<b>from RM600</b></span><span>Tap cards&nbsp;<b>from RM120</b></span></div>
-<div class="more"><a class="b" href="demos/#packages">See everything in each package</a><p>Selling online, or need customer logins? <a href="demos/#builds">Online Store and Member Portal</a> are quoted for you.</p></div></section>
+<div class="more"><a class="b" href="build/">Order your website</a><a class="b g" href="demos/#packages">See everything in each package</a><p>Selling online, or need customer logins? <a href="demos/#builds">Online Store and Member Portal</a> are quoted for you.</p></div></section>
 
 <section class="ask" id="answers"><h2>Straight answers.</h2><dl>
 <div><dt>Do I pay anything first?</dt><dd>No. See your first screen, then decide.</dd></div>
@@ -124,7 +124,7 @@ $('plat').onclick=e=>{const b=e.target.closest('button');if(b){pl=+b.dataset.i;c
 $('plans').innerHTML=[['Essential','RM1,500','Pick this if customers just need your menu, hours and location.',['One page','Prices, map and WhatsApp button','3 free changes']],
 ['Growth','RM2,800','Pick this if you take bookings or appointments.',['Up to 5 pages','Booking built in','5 free changes']],
 ['Premium','RM4,800','Pick this if you take orders, or want a look nobody else has.',['Up to 8 pages','Everything in Growth','Orders through your own POS','Custom imagery and motion','One signature feature from our demos','7 free changes']],
-['Bespoke','RM9,000','Pick this if you have several branches or an unusual idea.',['Everything in Premium','Planned with you from zero','10 free changes'],1]].map(([n,p,w,l,f])=>`<div class="plan"><h3>${n}</h3><strong>${f?'<small>from</small>':''}${p}</strong><p class="if">${w}</p><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul><a class="b ${n=='Growth'?'':'g'}" href="${wa(`Hi Panthera! I'm interested in ${n} (${p}). My business is `)}">Choose ${n}</a></div>`).join('');
+['Bespoke','RM9,000','Pick this if you have several branches or an unusual idea.',['Everything in Premium','Planned with you from zero','10 free changes'],1]].map(([n,p,w,l,f])=>`<div class="plan"><h3>${n}</h3><strong>${f?'<small>from</small>':''}${p}</strong><p class="if">${w}</p><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul><a class="b ${n=='Growth'?'':'g'}" href="${n=='Essential'?wa(`Hi Panthera! I'm interested in ${n} (${p}). My business is `):'build/#'+n.toLowerCase()}">${n=='Essential'?'Choose':'Build on'} ${n}</a></div>`).join('');
 // live 4D: move the pointer or scroll to turn it
 if(fold($('g1'),{t:6.35,trail:2.9,gain:1,d:[.44,.05,3.7],m:[.08,.42,1.35]}))document.querySelector('.still').remove();else $('g1').remove();
 fold($('g3'),{t:1.6,trail:3.6,gain:.75,d:[0,.12,4.3],m:[0,.2,1.9],speed:.12});
