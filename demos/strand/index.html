@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Strand | A Panthera demo</title>
+<meta name="description" content="A demo hair salon website by Panthera. Try a colour on, then see what time you'll be done."><meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f2f2f0"><link rel="icon" href="../../favicon.svg"><link rel="stylesheet" href="../kit.css">
+<style>
+@font-face{font-family:Bodoni;src:url(../f/bodoni.woff2) format("woff2");font-weight:400 900;font-display:swap}@font-face{font-family:Bodoni;src:url(../f/bodoni-i.woff2) format("woff2");font-weight:400 900;font-style:italic;font-display:swap}
+:root{--x:clamp(20px,3.4vw,56px);--ink:#160f0e;--r:#2b1712;--e:#c4541c}
+body{background:#f2f2f0;color:var(--ink);font:400 17px/1.5 Sans,Helvetica,Arial,sans-serif}h1,h2,.say{font-family:Bodoni,Didot,serif;font-weight:500;letter-spacing:-.045em;line-height:.9}
+.top{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(400px,1fr);min-height:calc(100svh - 54px)}
+.hair{position:relative;isolation:isolate;overflow:hidden;background:#eee}.hair img,.hair .t,.hair .t i{position:absolute;inset:0;width:100%;height:100%}.hair img{object-fit:cover}.hair .t{mix-blend-mode:multiply}.hair .t i{background:linear-gradient(var(--a) var(--p,30%),var(--b) calc(var(--p,30%) + 38%))}.hair .t i:last-child{animation:wipe 1.1s cubic-bezier(.6,0,.2,1)}@keyframes wipe{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0)}}.hair .s{mix-blend-mode:screen;opacity:.85}
+.top h1{position:absolute;left:calc(var(--x) - .05em);bottom:10px;z-index:3;color:#fff;font-size:clamp(110px,18.6vw,320px);line-height:.8;padding-bottom:.08em;mix-blend-mode:difference}
+.ctl{display:flex;flex-direction:column;padding:12px var(--x) 30px;gap:6px}.ctl header{display:flex;justify-content:space-between;align-items:center;min-height:44px}.ctl header a{min-height:44px;display:flex;align-items:center}
+.say{font-size:clamp(42px,4.1vw,70px);margin:auto 0 18px;min-height:2.7em;display:flex;flex-direction:column;justify-content:flex-end}.say em{display:block}
+.lab{display:flex;justify-content:space-between;margin-top:12px}.lab b{font-weight:500}.lab output{opacity:.75}
+.sw{display:flex;height:76px;gap:2px}.sw button{flex:1;background:linear-gradient(90deg,#0004,#fff2 35%,#0000 60%,#0003),var(--c);transition:flex .35s,transform .35s;transform-origin:50% 0}.sw button:hover{flex:1.5}.sw [aria-pressed=true]{flex:2.6;transform:scaleY(1.14)}.sw button:focus-visible{outline:3px solid var(--ink);z-index:2}
+input[type=range]{width:100%;height:44px;accent-color:var(--ink);cursor:pointer}
+.b{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:8px 28px;background:var(--ink);color:#fff;font-weight:500;transition:background .3s}.b:hover{background:#4a322d}.ctl .b{margin-top:10px}
+.looks{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));height:min(78svh,720px)}.looks button{position:relative;transition:none}.looks .hair{position:absolute;inset:0}.looks .t i{animation:none!important}.looks span{position:absolute;z-index:3;left:18px;right:10px;bottom:18px;color:#fff;font:italic 500 clamp(24px,2.3vw,38px)/.95 Bodoni,serif;letter-spacing:-.03em;text-shadow:0 1px 22px #000c}.looks button:hover span{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px}
+.book{padding:clamp(60px,11vh,130px) var(--x)}.book h2{font-size:clamp(50px,7.4vw,124px);line-height:1}.book h2 em{white-space:nowrap}
+.pick{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr);gap:26px clamp(28px,5vw,90px);margin:44px 0 40px}.pick h3{font-weight:500;font-size:17px;margin-bottom:8px}.pick button{display:flex;justify-content:space-between;gap:16px;width:100%;min-height:52px;align-items:center;border-top:1px solid #160f0e2e;opacity:.55;font-size:19px}.pick button span{font-size:16px}.pick button:hover{opacity:.85}.pick [aria-pressed=true]{opacity:1;font-weight:600}.pick [aria-pressed=true] span:first-child::before{content:"✓ "}
+.day{position:relative;height:96px;border-bottom:1px solid var(--ink);margin-top:10px}.day i{position:absolute;bottom:-28px;font-style:normal;font-size:14px;translate:-50% 0;white-space:nowrap}.day div{position:absolute;top:0;bottom:0;left:var(--l);width:var(--w);display:flex;transition:left .3s,width .3s}.day div span{flex:var(--f);background:var(--c);color:#fff;padding:10px 12px;overflow:hidden;white-space:nowrap;font-size:15px;font-weight:500;border-right:2px solid #f2f2f0;text-overflow:ellipsis}
+.slot{margin-top:40px}.fin{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px;margin-top:20px}.fin p{font-size:clamp(20px,1.8vw,26px)}
+@media(max-width:900px){.top{grid-template-columns:minmax(0,1fr)}.top>.hair{height:44svh;min-height:330px}.top h1{font-size:30.5vw}.ctl{padding-top:6px}.say{min-height:0;margin:6px 0 4px;font-size:44px;flex-direction:row;flex-wrap:wrap;justify-content:flex-start;gap:0 .2em}.sw{height:58px}
+.looks{grid-template-columns:repeat(6,46vw);overflow-x:auto;scroll-snap-type:x mandatory;height:60svh;scrollbar-width:none}.looks button{scroll-snap-align:start}.pick{grid-template-columns:minmax(0,1fr);gap:30px}.day i:nth-of-type(even){display:none}.day div span{padding:8px 6px;font-size:13px}.day .nr{font-size:0}}
+</style></head><body id="top">
+<section class="top" id="colour"><div class="hair" id="big"><img src="hair.webp" alt="Long waves of hair in the colour you picked" fetchpriority="high"><div class="t"><i></i></div><img class="s" src="shine.webp" alt=""><h1>Strand</h1></div>
+<div class="ctl"><header><a href="#book" data-bm="Tempah">Book</a><span id="lang"><button data-lang="en">EN</button> <button data-lang="bm">BM</button></span></header>
+<p class="say" id="say" aria-live="polite"></p>
+<div class="lab"><b data-bm="Akar">Roots</b></div><div class="sw" id="ro"></div>
+<div class="lab"><b data-bm="Hujung">Ends</b></div><div class="sw" id="en"></div>
+<div class="lab"><label for="bl"><b data-bm="Mula bertukar di">Where it changes</b></label></div><input type="range" id="bl" min="0" max="62" value="26">
+<div class="lab"><label for="wk"><b data-bm="Lihat ia pudar">Watch it fade</b></label><output id="wo"></output></div><input type="range" id="wk" min="0" max="8" value="0">
+<button class="b" id="want"></button></div></section>
+
+<section class="looks" id="looks" aria-label="Looks"></section>
+
+<section class="book" id="book"><h2 id="done"></h2><div class="pick"><div><h3 data-bm="Apa yang anda mahu?">What are you having?</h3><div id="sv"></div></div><div><h3 data-bm="Dengan siapa?">Who with?</h3><div id="who"></div></div><div><h3 data-bm="Hari apa?">Which day?</h3><div id="dy"></div></div></div>
+<div class="day" id="day"></div><div class="slot"><label for="st" data-bm="Geser masa mula">Slide your start time</label><input type="range" id="st" min="10" max="19" step=".5" value="11"></div><div class="fin"><p id="tot"></p><button class="b" id="go" data-bm="Minta masa ini">Ask for this time</button></div></section>
+<script src="../data.js"></script><script src="../kit.js"></script>
+<script>
+{
+const C=[['Jet','Hitam pekat','#15121a'],['Espresso','Espresso','#3a2018'],['Black cherry','Ceri hitam','#5d1224'],['Rosewood','Kayu mawar','#a04d49'],['Copper','Tembaga','#cb5a1e'],['Honey','Madu','#d39d50'],['Butter','Mentega','#f0d694'],['Ash','Kelabu abu','#9a9188'],['Lilac','Ungu muda','#a78fca'],['Ink blue','Biru dakwat','#2a3a72']];
+let r=1,e=4,p=26,wk=0;const n=i=>T(C[i][0],C[i][1]);
+const hex=h=>[1,3,5].map(i=>parseInt(h.substr(i,2),16)),mix=(a,b,k)=>a.map((v,i)=>v+(b[i]-v)*k),rgb=c=>`rgb(${c.map(Math.round)})`;
+// colour washes out towards warm blonde. Dark shades hold on for longer
+const aged=i=>{const c=hex(C[i][2]),l=(c[0]*.3+c[1]*.59+c[2]*.11)/255;return rgb(mix(c,mix(c,[196,152,104],.75),wk/8*(.35+l*.75)))};
+const layer=()=>`--a:${aged(r)};--b:${aged(e)};--p:${p}%`;let last='';
+const paint=w=>{const t=$('#big .t'),s=layer();if(w&&!calm&&last!=s){const i=document.createElement('i');i.style.cssText=s;t.append(i);while(t.children.length>2)t.firstChild.remove()}else t.lastElementChild.style.cssText=s;last=s;document.documentElement.style.setProperty('--r',C[r][2])};
+const ui=()=>{const sw=(id,v)=>$(id).innerHTML=C.map((c,i)=>`<button data-i="${i}" style="--c:${c[2]}" aria-label="${n(i)}" aria-pressed="${i==v}"></button>`).join('');sw('#ro',r);sw('#en',e);
+ $('#say').innerHTML=r==e?`<span>${n(r)}</span>`:`<span>${n(r)}</span><em>${T('into','ke')} ${n(e).toLowerCase()}</em>`;$('#wo').textContent=wk?T(`After ${wk} ${wk>1?'weeks':'week'}`,`Selepas ${wk} minggu`):T('Today','Hari ini');$('#want').textContent=T('Book this colour','Tempah warna ini')};
+for(const[id,f]of[['#ro',i=>r=i],['#en',i=>e=i]])$(id).onclick=v=>{const b=v.target.closest('button');if(b){f(+b.dataset.i);ui();paint(1);day();$(`${id} [data-i="${b.dataset.i}"]`).focus({preventScroll:true})}};
+$('#bl').oninput=v=>{p=+v.target.value;paint()};$('#wk').oninput=v=>{wk=+v.target.value;paint();ui()};
+$('#want').onclick=()=>{S.add(1);if(r!=e)S.add(2);day();$('#book').scrollIntoView()};
+const L=[[2,2,30],[1,5,30],[0,9,34],[3,6,20],[4,4,30],[7,8,16]];
+const looks=()=>$('#looks').innerHTML=L.map((l,i)=>`<button data-i="${i}"><div class="hair"><img src="hair.webp" alt="" loading="lazy" style="object-position:${i*19}% 50%"><div class="t"><i style="--a:${C[l[0]][2]};--b:${C[l[1]][2]};--p:${l[2]}%"></i></div><img class="s" src="shine.webp" alt="" loading="lazy" style="object-position:${i*19}% 50%"></div><span>${l[0]==l[1]?n(l[0]):n(l[0])+' '+T('into','ke')+' '+n(l[1]).toLowerCase()}</span></button>`).join('');
+$('#looks').onclick=v=>{const b=v.target.closest('button');if(b){[r,e,p]=L[b.dataset.i];$('#bl').value=p;wk=0;$('#wk').value=0;ui();paint(1);day();$('#colour').scrollIntoView()}};
+// ---- booking: services stack up into one finish time
+const V=[['Cut','Potong',45,90],['Colour','Warna',105,280],['Blend','Campuran dua warna',45,140],['Treatment','Rawatan',30,110],['Blow-dry','Blow',30,60]],W=[['Mei Lin','colour','warna',[2,3,4,5,6]],['Farah','cuts','potongan',[0,2,3,5,6]],['Jo','both','kedua-duanya',[0,3,4,5,6]]],H=[[10,20],null,[10,20],[10,20],[10,20],[10,20],[10,20]];
+const S=new Set([0,1]);let w=0,st=11,ds=[],dd=0;const days=()=>{ds=nextDays(H,12).filter(d=>W[w][3].includes(d.getDay())).slice(0,4);dd=Math.min(dd,ds.length-1)};
+const day=()=>{days();if(!S.size)S.add(0);const s=[...S].sort(),m=s.reduce((a,i)=>a+V[i][2],0),rm=s.reduce((a,i)=>a+V[i][3],0);const mx=20-m/60;$('#st').max=Math.floor(mx*2)/2;st=Math.min(st,+$('#st').max);$('#st').value=st;
+ $('#sv').innerHTML=V.map((v,i)=>`<button data-i="${i}" aria-pressed="${S.has(i)}"><span>${T(v[0],v[1])}</span><span>${v[2]} min, RM ${v[3]}</span></button>`).join('');
+ $('#who').innerHTML=W.map((v,i)=>`<button data-i="${i}" aria-pressed="${i==w}"><span>${v[0]}</span><span>${T(v[1],v[2])}</span></button>`).join('');
+ $('#dy').innerHTML=ds.map((d,i)=>`<button data-i="${i}" aria-pressed="${i==dd}"><span>${date(d)}</span></button>`).join('');
+ $('#done').innerHTML=T(`Done by <em>${clock(st+m/60)}</em>`,`Siap pada <em>${clock(st+m/60)}</em>`);
+ const cc=['#160f0e','#8a3d14','#a8621f','#5d6b62','#6f5a78'];$('#day').innerHTML=`<div style="--l:${(st-10)*10}%;--w:${m/6}%">${s.map(i=>`<span class="${V[i][2]<60?'nr':''}" style="--f:${V[i][2]};--c:${cc[i]}">${T(V[i][0],V[i][1])}</span>`).join('')}</div>`+Array.from({length:11},(_,i)=>`<i style="left:${i*10}%${i==0?';translate:0 0':i==10?';translate:-100% 0':''}">${clock(10+i)}</i>`).join('');
+ const col=S.has(1)?(r==e?n(r):`${n(r)} ${T('into','ke')} ${n(e).toLowerCase()}`):'';$('#tot').textContent=T(`${clock(st)} to ${clock(st+m/60)} with ${W[w][0]}, about RM ${rm}${col?`. ${col}`:''}.`,`${clock(st)} hingga ${clock(st+m/60)} dengan ${W[w][0]}, lebih kurang RM ${rm}${col?`. ${col}`:''}.`);
+ $('#go').onclick=()=>owner([T('New appointment request','Permintaan temu janji baharu'),s.map(i=>T(V[i][0],V[i][1])).join(' + '),col&&T('Colour: ','Warna: ')+col,`${date(ds[dd])}, ${clock(st)} ${T('to','hingga')} ${clock(st+m/60)}`,T('With ','Dengan ')+W[w][0],T('About ','Lebih kurang ')+'RM '+rm])};
+$('#sv').onclick=v=>{const b=v.target.closest('button');if(b){const i=+b.dataset.i;S.has(i)?S.size>1&&S.delete(i):S.add(i);day()}};$('#who').onclick=v=>{const b=v.target.closest('button');if(b){w=+b.dataset.i;day()}};$('#dy').onclick=v=>{const b=v.target.closest('button');if(b){dd=+b.dataset.i;day()}};$('#st').oninput=v=>{st=+v.target.value;day()};
+onLang.push(ui,looks,day);paint();kit('strand',{shade:'colour',staff:'book',book:'book',prices:'book',bm:'lang'});
+}
+</script></body></html>
